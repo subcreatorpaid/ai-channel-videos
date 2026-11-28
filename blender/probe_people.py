@@ -13,9 +13,9 @@ info = {"macro_default": TS.get_default_macro_info_dict(), "assets": {k: [os.pat
 json.dump(info, open(os.path.join(OUT, "mpfb_assets.json"), "w"), indent=1, default=str)
 
 PEOPLE = {
-    "alexander": dict(gender=1.0, age=0.5, muscle=0.7, weight=0.45, height=0.45, skin="young caucasian male", hair="short02", eyes="brown"),
-    "philip": dict(gender=1.0, age=0.72, muscle=0.75, weight=0.65, height=0.55, skin="middleage caucasian male", hair="short04", eyes="brown"),
-    "olympias": dict(gender=0.0, age=0.55, muscle=0.45, weight=0.4, height=0.5, skin="young caucasian female", hair="long01", eyes="green"),
+    "alexander": dict(gender=1.0, age=0.5, muscle=0.7, weight=0.45, height=0.45, skin="young caucasian male", hair="short02", eyes="high-poly"),
+    "philip": dict(gender=1.0, age=0.72, muscle=0.75, weight=0.65, height=0.55, skin="middleage caucasian male", hair="short04", eyes="high-poly", skin_type="MAKESKIN"),
+    "olympias": dict(gender=0.0, age=0.55, muscle=0.45, weight=0.4, height=0.5, skin="young caucasian female", hair="long01", eyes="high-poly"),
 }
 sc = bpy.context.scene
 w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
@@ -46,5 +46,15 @@ for name, spec in PEOPLE.items():
         sc.render.filepath = os.path.join(OUT, f"person_{name}.jpg")
         bpy.ops.render.render(write_still=True)
         print("RENDERED", name, "height", round(hd, 2), flush=True)
+        for o in objs:
+            if o.type != "MESH":
+                continue
+            for ms in o.material_slots:
+                m = ms.material
+                if not m or not m.use_nodes:
+                    print("MAT", o.name, m and m.name, "no nodes"); continue
+                imgs = [(n.image.filepath, n.image.has_data, tuple(n.image.size)) for n in m.node_tree.nodes if n.type == "TEX_IMAGE" and n.image]
+                groups = [n.node_tree.name for n in m.node_tree.nodes if n.type == "GROUP" and n.node_tree]
+                print("MAT", o.name, m.name, "imgs", imgs, "groups", groups, flush=True)
     except Exception:
         print("FAIL", name, traceback.format_exc(), flush=True)

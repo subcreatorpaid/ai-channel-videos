@@ -87,7 +87,7 @@ def make_person(spec, name="Person"):
         except Exception as e:
             print("skin fail", skin, e)
     for sub in ("eyes", "eyebrows", "eyelashes", "teeth", "hair"):
-        p = _pick(A[sub], spec.get(sub, {"eyes": "brown", "eyebrows": "eyebrow001", "eyelashes": "eyelashes01",
+        p = _pick(A[sub], spec.get(sub, {"eyes": "high-poly", "eyebrows": "eyebrow001", "eyelashes": "eyelashes01",
                                          "teeth": "teeth", "hair": None}[sub]))
         if p:
             try:
