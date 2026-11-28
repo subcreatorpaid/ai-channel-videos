@@ -1,0 +1,52 @@
+name: Blender (realistic 3D test renders)
+# Realistic 3D route (2026-11-28): Blender + free CC0 assets, rendered here because the cloud container
+# cannot download Blender. Runs on pushes that touch blender/**. Output: workflow artifact (never posted).
+on:
+  push:
+    paths: ["blender/**", ".github/workflows/blender.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blender-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  BL_VER: "4.2.3"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache Blender and assets
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/blender
+            ~/assets
+          key: blender-${{ env.BL_VER }}-assets-${{ hashFiles('blender/assets.py') }}
+      - name: Install Blender
+        run: |
+          if [ ! -x ~/blender/blender ]; then
+            mkdir -p ~/blender
+            curl -sSL "https://download.blender.org/release/Blender4.2/blender-${BL_VER}-linux-x64.tar.xz" | tar -xJ -C ~/blender --strip-components=1
+          fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 >/dev/null
+          ~/blender/blender --version | head -1
+      - name: Fetch free assets (probe)
+        run: python3 blender/assets.py ~/assets | tee probe.txt
+      - name: Render test
+        run: |
+          mkdir -p out
+          ~/blender/blender -b --factory-startup -P blender/test_scene.py -- ~/assets out 2>&1 | grep -vE "^Fra:.*(Synchronizing|Updating)" | tail -60
+          cp probe.txt out/
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blender-test
+          path: out/
+          retention-days: 7
