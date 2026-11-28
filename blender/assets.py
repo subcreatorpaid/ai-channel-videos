@@ -54,7 +54,15 @@ def mh():
     return os.path.getsize(z)
 man["makehuman_assets"] = probe("makehuman system assets", mh)
 probe("mpfb github releases", lambda: [a["browser_download_url"] for r in json.loads(get("https://api.github.com/repos/makehumancommunity/mpfb2/releases"))[:1] for a in r["assets"]])
-probe("blender extensions mpfb", lambda: get("https://extensions.blender.org/api/v1/extensions/?q=mpfb")[:300])
+def mpfb():
+    j = json.loads(get("https://extensions.blender.org/api/v1/extensions/"))
+    for e in j.get("data", []):
+        if e.get("id") == "mpfb":
+            z = os.path.join(D, "mpfb.zip")
+            if not os.path.exists(z): get(e["archive_url"], z)
+            return e.get("version"), os.path.getsize(z)
+    raise RuntimeError("mpfb not listed")
+man["mpfb"] = probe("blender extensions mpfb", mpfb)
 probe("rhubarb releases", lambda: [a["browser_download_url"] for a in json.loads(get("https://api.github.com/repos/DanielSWolf/rhubarb-lip-sync/releases/latest"))["assets"]])
 probe("cmu mocap bvh (cgspeed mirror)", lambda: len(get("https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/001/01_01.amc")))
 probe("poly pizza horse search", lambda: get("https://poly.pizza/api/search/horse")[:200])

@@ -39,12 +39,10 @@ jobs:
           ~/blender/blender --version | head -1
       - name: Fetch free assets (probe)
         run: python3 blender/assets.py ~/assets | tee probe.txt
-      - name: Render test (Cycles and EEVEE)
+      - name: Probe realistic humans (MPFB)
         run: |
           mkdir -p out
-          for ENG in EEVEE CYCLES; do
-            xvfb-run -a -s "-screen 0 1920x1080x24" ~/blender/blender -b --factory-startup -P blender/test_scene.py -- ~/assets out $ENG 2>&1 | grep -E "RENDERED|Error|error|Traceback|EEVEE|GPU" | tail -30
-          done
+          ~/blender/blender -b --factory-startup -P blender/probe_mpfb.py -- ~/assets/mpfb.zip ~/assets/mh_system_cc0.zip out 2>&1 | grep -vE "^Fra:" | tail -80
           cp probe.txt out/
           ls -la out
       - name: Save frames to the branch (cloud container cannot read artifacts)
