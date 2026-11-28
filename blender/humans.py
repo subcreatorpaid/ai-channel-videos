@@ -51,7 +51,7 @@ def list_assets():
 def _pick(paths, key):
     if not key:
         return None
-    key = key.lower()
+    key = key.lower().replace(" ", "_")
     hits = [p for p in paths if key in os.path.basename(p).lower() or key in p.lower()]
     return sorted(hits, key=len)[0] if hits else None
 
@@ -81,6 +81,7 @@ def make_person(spec, name="Person"):
         print("rig fail", e)
     A = list_assets()
     skin = _pick(A["skins"], spec.get("skin", "young caucasian male"))
+    print("skin pick", skin, flush=True)
     if skin:
         try:
             HS.set_character_skin(skin, base, skin_type=spec.get("skin_type", "ENHANCED_SSS"))
