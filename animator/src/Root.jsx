@@ -8,6 +8,7 @@ import {Flow} from './flow/Flow';
 import {Wide} from './wide/Wide';
 import {ThumbWide} from './wide/ThumbWide';
 import {Lore} from './lore/Lore';
+import {Epic} from './epic/Epic';
 
 // Long-form (main channel format): "Long" 1920x1080 + "ThumbWide" 1280x720 (spec "style": "wide", docs/animator-rules.md).
 // Vertical Shorts (cut from long videos from week 4): "Short" 1080x1920 with the scene kits copied from the first project.
@@ -17,7 +18,7 @@ const wideSample = {fps: 30, total: 150, audio: false, beats: [
   {say: 'Sample', from: 0, frames: 150, speakFrom: 10, speakFrames: 120, words: [], show: {type: 'title', kicker: 'Sample', title: 'Automate your *week* with AI', sub: 'Long-form scene kit, 1920x1080'}},
 ]};
 // "Long" renders the born-as lore style when spec "style" is "lore" (docs/lore-style.md), else the tutorial kit.
-const LongForm = (p) => (p.style === 'lore' ? <Lore {...p} /> : <Wide {...p} />);
+const LongForm = (p) => (p.style === 'lore' ? <Lore {...p} /> : p.style === 'epic' ? <Epic {...p} /> : <Wide {...p} />);
 const meta = ({props}) => ({durationInFrames: Math.max(30, props.total || 90), fps: props.fps || 30});
 
 export const Root = () => (
