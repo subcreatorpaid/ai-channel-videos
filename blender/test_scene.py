@@ -5,6 +5,7 @@ import bpy, json, math, os, sys, time
 
 argv = sys.argv[sys.argv.index("--") + 1:]
 A, OUT = argv[0], argv[1]
+ENGINE = argv[2] if len(argv) > 2 else "CYCLES"
 man = json.load(open(os.path.join(A, "manifest.json")))
 sc = bpy.context.scene
 for o in list(bpy.data.objects):
@@ -130,11 +131,22 @@ cam.keyframe_insert("location", frame=1)
 cam.location = (-4.5, -6, 1.65)
 cam.keyframe_insert("location", frame=48)
 
-sc.render.engine = "CYCLES"
-sc.cycles.device = "CPU"
-sc.cycles.samples = 48
+if ENGINE == "EEVEE":
+    sc.render.engine = "BLENDER_EEVEE_NEXT"
+    sc.eevee.taa_render_samples = 32
+    sc.eevee.use_shadows = True
+    sc.eevee.use_raytracing = True
+    sc.eevee.ray_tracing_options.resolution_scale = "2"
+    sc.eevee.use_volumetric_shadows = True
+else:
+    sc.render.engine = "CYCLES"
+    sc.cycles.device = "CPU"
+    sc.cycles.samples = 16
+    sc.cycles.use_adaptive_sampling = True
+    sc.cycles.max_bounces = 4
 sc.cycles.use_denoising = True
 sc.cycles.denoiser = "OPENIMAGEDENOISE"
+sc.cycles.denoising_prefilter = "ACCURATE"
 sc.render.resolution_x, sc.render.resolution_y = 1920, 1080
 sc.view_settings.view_transform = "AgX"
 sc.view_settings.look = "AgX - Punchy"
@@ -145,9 +157,9 @@ sc.frame_start, sc.frame_end = 1, 48
 times = []
 for f in (1, 24, 48):
     sc.frame_set(f)
-    sc.render.filepath = os.path.join(OUT, f"court_{f:03d}.jpg")
+    sc.render.filepath = os.path.join(OUT, f"court_{ENGINE.lower()}_{f:03d}.jpg")
     t = time.time()
     bpy.ops.render.render(write_still=True)
     times.append(round(time.time() - t, 1))
-    print(f"RENDERED frame {f} in {times[-1]} s", flush=True)
-json.dump({"seconds_per_frame": times, "samples": sc.cycles.samples}, open(os.path.join(OUT, "timing.json"), "w"))
+    print(f"RENDERED {ENGINE} frame {f} in {times[-1]} s", flush=True)
+json.dump({"engine": ENGINE, "seconds_per_frame": times}, open(os.path.join(OUT, f"timing_{ENGINE.lower()}.json"), "w"))
