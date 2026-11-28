@@ -1,0 +1,168 @@
+installed ['bl_ext.user_default.mpfb']
+module bl_ext.user_default.mpfb
+user data /home/runner/.config/blender/4.2/extensions/.user/user_default/mpfb/data/ home /home/runner/.config/blender/4.2/extensions/.user/user_default/mpfb/
+asset zip top ['clothes', 'eyebrows', 'eyelashes', 'eyes', 'hair', 'packs', 'proxymeshes', 'skins', 'teeth', 'tongue'] 517
+user data now ['packs', 'eyes', 'proxymeshes', 'teeth', 'skins', 'eyebrows', 'tongue', 'hair', 'clothes', 'eyelashes']
+== humanservice.HumanService
+   add_builtin_rig (basemesh, rig_name, *, import_weights=True, operator=None)
+   add_custom_rig (basemesh, rig_name, *, import_weights=True, operator=None)
+   add_mhclo_asset (mhclo_file, basemesh, asset_type='Clothes', subdiv_levels=1, material_type='MAKESKIN', alternative_materials=None, color_adjustments=None, set_up_rigging=True, interpolate_weights=True, import_subrig=True, import_weights=True, *, operator=None)
+   create_human (mask_helpers=True, detailed_helpers=True, extra_vertex_groups=True, feet_on_ground=True, scale=0.1, macro_detail_dict=None)
+   deserialize_from_dict (human_info, deserialization_settings)
+   deserialize_from_json_file (filename, deserialization_settings)
+   deserialize_from_mhm (filename, deserialization_settings)
+   get_asset_sources_of_equipped_mesh_assets (basemesh)
+   get_default_deserialization_settings ()
+   get_list_of_human_presets (as_list_enum=True, use_cache=True)
+   refit (blender_object, *, operator=None)
+   serialize_to_json_file (basemesh, filename, save_clothes=False)
+   serialize_to_json_string (basemesh, save_clothes=False)
+   set_character_skin (mhmat_file, basemesh, bodyproxy=None, skin_type='ENHANCED_SSS', material_instances=True, slot_overrides=None, *, operator=None)
+   unload_mhclo_asset (basemesh, asset)
+   update_list_of_human_presets ()
+== targetservice.TargetService
+   bake_targets (basemesh)
+   bulk_load_targets (blender_object, target_stack, encode_target_names=False)
+   calculate_target_stack_from_macro_info_dict (macro_info, cutoff=0.01)
+   create_shape_key (blender_object, shape_key_name, also_create_basis=True, create_from_mix=False)
+   decode_shapekey_name (encoded_name)
+   encode_shapekey_name (original_name)
+   expression_name_to_shapekey_name (face_unit_name)
+   filename_to_shapekey_name (filename, *, macrodetail: bool | None = False, encode_name: bool | None = None)
+   get_current_macro_targets (basemesh, decode_names=True)
+   get_default_macro_info_dict ()
+   get_macro_info_dict_from_basemesh (basemesh)
+   get_shape_key_as_dict (blender_object, shape_key_name: str | bpy.types.ShapeKey, *, smaller_than_counts_as_unmodified=0.0001, only_modified_verts=True)
+   get_target_stack (blender_object, exclude_starts_with=None, exclude_ends_with=None)
+   get_target_value (blender_object, target_name)
+   has_any_shapekey (blender_object)
+   has_target (blender_object, target_name, also_check_for_encoded=True)
+   load_target (blender_object, full_path, *, weight=0.0, name=None)
+   macrodetail_filename_to_shapekey_name (filename, encode_name: bool = False)
+   prune_shapekeys (blender_object, cutoff=0.0001)
+   reapply_all_details (basemesh, remove_zero_weight_targets=True)
+   reapply_macro_details (basemesh, remove_zero_weight_targets=True)
+   set_target_value (blender_object, target_name, value, delete_target_on_zero=False)
+   shape_key_info_as_target_string (shape_key_info, include_header=True)
+   shapekey_is_target (shapekey_name)
+   shapekey_name_to_expression_name (shapekey_name)
+   symmetrize_shape_key (blender_object, shape_key_name, copy_left_to_right=True)
+   target_full_path (target_name)
+   target_string_to_shape_key (target_string, shape_key_name, blender_object, *, reuse_existing=False)
+   translate_mhm_target_line_to_target_fragment (mhm_line)
+== assetservice.AssetService
+   alternative_material_tiles_for_asset (asset_source: str | None, asset_subdir: str = 'clothes') -> list[dict[str, typing.Any]]
+   alternative_materials_for_asset (asset_source: str | None, asset_subdir: str = 'clothes', exclude_default: bool = True) -> list[str]
+   check_asset_pack_zip (filename: str) -> str | None
+   check_if_modern_makehuman_system_assets_installed () -> tuple[bool, bool]
+   find_asset_absolute_path (asset_path_fragment: str, asset_subdir: str = 'clothes') -> str | None
+   find_asset_files_matching_pattern (asset_roots: list[str], pattern: str = '*.mhclo') -> list[pathlib.Path]
+   fix_and_extract_asset_pack_zip (filename: str, target_dir: str) -> str | None
+   get_asset_list (asset_subdir: str = 'clothes', asset_type: str = 'mhclo') -> dict[str, dict[str, typing.Any]]
+   get_asset_names_in_pack (pack_name: str) -> list[str]
+   get_asset_names_in_pack_pattern (pack_pattern: str) -> list[str]
+   get_asset_roots (asset_subdir: str = 'clothes') -> list[str]
+   get_available_data_roots () -> list[str]
+   get_custom_rigs (use_cache: bool = True) -> list[dict[str, typing.Any]]
+   get_custom_rigs_enum_items () -> list[tuple[str, str, str]]
+   get_pack_names () -> list[str]
+   get_placeholder_thumbnail () -> Any
+   have_any_pack_meta_data () -> bool
+   invalidate_alternative_materials_cache () -> None
+   invalidate_custom_rig_cache () -> None
+   invalidate_pack_metadata_cache () -> None
+   list_bvh_assets (asset_subdir: str = 'poses') -> list[pathlib.Path]
+   list_ink_layer_assets (asset_subdir: str = 'ink_layers') -> list[pathlib.Path]
+   list_mhclo_assets (asset_subdir: str = 'clothes') -> list[pathlib.Path]
+   list_mhmat_assets (asset_subdir: str = 'skins') -> list[pathlib.Path]
+   list_proxy_assets (asset_subdir: str = 'proxymeshes') -> list[pathlib.Path]
+   path_to_fragment (asset_full_path: str, relative_to_fragment: str | None = None, asset_subdir: str = 'clothes') -> str
+   rescan_pack_metadata () -> None
+   system_assets_pack_is_installed () -> bool
+   update_all_asset_lists () -> None
+   update_asset_list (asset_subdir: str = 'clothes', asset_type: str = 'mhclo') -> None
+== rigservice.RigService
+   activate_pose_bone_by_name (name, armature_object, also_select_bone=True, also_deselect_all_other_bones=True)
+   add_bone_constraint_to_pose_bone (bone_name, armature_object, constraint_name)
+   add_copy_rotation_constraint_to_pose_bone (bone_to_restrain_name, bone_to_copy_from_name, armature_object, copy_x=True, copy_y=True, copy_z=True)
+   add_ik_constraint_to_pose_bone (bone_name, armature_object, target, chain_length=2)
+   add_ik_rotation_lock_to_pose_bone (bone_name, armature_object, lock_x=False, lock_y=False, lock_z=False)
+   add_path_object_to_bone (armature_object, bone_name, bevel_depth=0.015)
+   add_rotation_constraint_to_pose_bone (bone_name, armature_object, limit_x=False, limit_y=False, limit_z=False)
+   add_uv_sphere_object_to_bone (armature_object, bone_name, sphere_scale=0.01, tail_rather_than_head=False)
+   apply_pose_as_rest_pose (armature_object)
+   apply_weights (armature_objects, basemesh, mhw_dict, *, all=False, replace=False)
+   copy_pose (from_armature, to_armature, only_rotation=True)
+   create_rig_from_skeleton_info (name, data, parent=None, scale=0.1)
+   display_pose_bone_as_empty (armature_object, bone_name, empty_type='SPHERE', scale=1.0)
+   ensure_armature_has_bone_shape_objects_as_children (armature_object)
+   ensure_armature_modifier (obj, armature_object, *, move_to_top=True, subrig=None)
+   ensure_global_poses_are_available ()
+   find_arm_length (armature_object)
+   find_edit_bone_by_name (name, armature_object)
+   find_extra_bones (armature_object) -> Optional[list[str]]
+   find_leg_length (armature_object)
+   find_pose_bone_by_name (name, armature_object)
+   find_pose_bone_head_world_location (bone_name, armature_object)
+   find_pose_bone_tail_world_location (bone_name, armature_object)
+   generate_rigify_rig (meta_rig, *, name: str = '', meta_rig_action: str = 'hide')
+   get_bone_orientation_info_as_dict (armature_object)
+   get_deform_group_bones (armature_object) -> list[str]
+   get_extra_bones (armature_object) -> list[str]
+   get_pose_as_dict (armature_object, root_bone_translation=True, ik_bone_translation=True, fk_bone_translation=False, onlyselected=False)
+   get_rig_weight_fallbacks (rig_type)
+   get_weights (armature_objects, basemesh, exclude_weights_below=0.0001, all_groups=False, all_bones=False, all_masks=True)
+   get_world_space_location_of_pose_bone (bone_name, armature_object)
+   identify_rig (armature_object)
+   infer_metarig_type_from_generated (rigify_object)
+   load_weights (armature_objects, basemesh, mhw_filename, *, all=False, replace=False)
+   mirror_bone_weights_inside_center_bone (armature_object, bone_name, left_to_right=False)
+   mirror_bone_weights_to_other_side_bone (armature_object, source_bone_name, target_bone_name)
+   normalize_rotation_mode (armature_object, rotation_mode='XYZ')
+   refit_existing_armature (armature_object, basemesh)
+   refit_existing_subrig (armature_object, parent_rig)
+   remove_all_constraints_from_pose_bone (bone_name, armature_object)
+   set_bone_orientation_from_info_in_dict (armature_object, new_bone_orientation)
+   set_extra_bones (armature_object, extra_bones: list[str] | None)
+   set_ik_rotation_limits (bone_name, armature_object, axis, min_angle=0, max_angle=0)
+   set_pose_from_dict (armature_object, pose, from_rest_pose=True)
+   symmetrize_all_bone_weights (armature_object, left_to_right=False, rig_type=None)
+== animationservice.AnimationService
+   duplicate_keyframe (armature_object: bpy_types.Object, source_keyframe: int, target_keyframe: int) -> None
+   duplicate_keyframes (armature_object: bpy_types.Object, start_duplicate_at: int, first_keyframe: int, last_keyframe: int) -> None
+   get_bone_movement_distance (armature_object: bpy_types.Object, bone_name: str, start_keyframe: int, end_keyframe: int) -> list
+   get_key_frames_as_dict (armature_object: bpy_types.Object) -> dict
+   get_max_keyframe (armature_object: bpy_types.Object) -> Optional[int]
+   import_bvh_file_as_pose (dest_rig: bpy_types.Object, bvh_file_path: str) -> None
+   make_cyclic (armature_object: bpy_types.Object, bone_with_offset: Optional[str] = None) -> None
+   move_bone_for_all_keyframes (armature_object: bpy_types.Object, bone_name: str, distance: list, start_keyframe: int, end_keyframe: int) -> None
+   set_key_frames_from_dict (armature_object: bpy_types.Object, animation_dict: dict, frame_offset: int = 0, skip_first_frame: bool = False) -> None
+== materialservice.MaterialService
+   add_focus_nodes (material, uv_map_name=None)
+   apply_color_adjustment (blender_object, color_adjustment) -> None
+   as_blend_path (path: str) -> tuple[str, str, str]
+   assign_new_or_existing_material (name: str, blender_object) -> bpy.types.Material
+   create_and_assign_material_slots (basemesh, bodyproxy=None) -> None
+   create_empty_material (name: str, blender_object=None) -> bpy.types.Material
+   create_v2_skin_material (name: str, blender_object=None, mhmat_file: str | None = None) -> bpy.types.Material
+   delete_all_materials (blender_object, also_destroy_groups: bool = False) -> None
+   find_color_adjustment (blender_object) -> dict | None
+   get_diffuse_colors () -> dict[str, list[float]]
+   get_eye_diffuse_color () -> list[float]
+   get_generic_bodypart_diffuse_color () -> list[float]
+   get_generic_clothes_diffuse_color () -> list[float]
+   get_ink_layer_info (mesh_object, ink_layer: int = 1) -> tuple[str, str]
+   get_material (blender_object, slot: int = 0) -> bpy.types.Material | None
+   get_number_of_ink_layers (material) -> int
+   get_skin_diffuse_color () -> list[float]
+   get_teeth_diffuse_color () -> list[float]
+   has_materials (blender_object) -> bool
+   identify_material (material) -> str
+   load_ink_layer (mesh_object, ink_layer_json_path)
+   load_material_from_blend_file (path: str, blender_object=None) -> bpy.types.Material
+   remove_all_makeup (material, basemesh=None) -> None
+   save_material_in_blend_file (blender_object, path_to_blend_file, material_number: int | None = None, fake_user: bool = False) -> None
+   set_normalmap (material, filename: str) -> None
+created Human 19158
+rig ok
+rendered human
