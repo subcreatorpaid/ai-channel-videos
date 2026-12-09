@@ -1,0 +1,7431 @@
+{
+"total": 565.627,
+"lines": [
+{
+"i": 0,
+"who": "N",
+"tag": "awe",
+"say": "If you were born as Alexander the Great,",
+"t0": 0.45,
+"t1": 2.791,
+"words": [
+{
+"w": "if",
+"t": 0.48
+},
+{
+"w": "you",
+"t": 0.644
+},
+{
+"w": "were",
+"t": 0.863
+},
+{
+"w": "born",
+"t": 1.137
+},
+{
+"w": "as",
+"t": 1.411
+},
+{
+"w": "alexander",
+"t": 1.575
+},
+{
+"w": "the",
+"t": 2.123
+},
+{
+"w": "great",
+"t": 2.342
+}
+]
+},
+{
+"i": 1,
+"who": "N",
+"tag": "fast",
+"say": "you'd tame a horse that nobody else could ride,",
+"t0": 3.091,
+"t1": 5.457,
+"words": [
+{
+"w": "you'd",
+"t": 3.121
+},
+{
+"w": "tame",
+"t": 3.362
+},
+{
+"w": "a",
+"t": 3.602
+},
+{
+"w": "horse",
+"t": 3.699
+},
+{
+"w": "that",
+"t": 3.988
+},
+{
+"w": "nobody",
+"t": 4.229
+},
+{
+"w": "else",
+"t": 4.566
+},
+{
+"w": "could",
+"t": 4.807
+},
+{
+"w": "ride",
+"t": 5.096
+}
+]
+},
+{
+"i": 2,
+"who": "N",
+"tag": "fast",
+"say": "cross the known world with an army at your back,",
+"t0": 5.757,
+"t1": 8.026,
+"words": [
+{
+"w": "cross",
+"t": 5.787
+},
+{
+"w": "the",
+"t": 6.051
+},
+{
+"w": "known",
+"t": 6.228
+},
+{
+"w": "world",
+"t": 6.493
+},
+{
+"w": "with",
+"t": 6.758
+},
+{
+"w": "an",
+"t": 6.979
+},
+{
+"w": "army",
+"t": 7.111
+},
+{
+"w": "at",
+"t": 7.332
+},
+{
+"w": "your",
+"t": 7.464
+},
+{
+"w": "back",
+"t": 7.685
+}
+]
+},
+{
+"i": 3,
+"who": "N",
+"tag": "shout",
+"say": "and never lose a single battle.",
+"t0": 8.326,
+"t1": 9.961,
+"words": [
+{
+"w": "and",
+"t": 8.356
+},
+{
+"w": "never",
+"t": 8.548
+},
+{
+"w": "lose",
+"t": 8.835
+},
+{
+"w": "a",
+"t": 9.075
+},
+{
+"w": "single",
+"t": 9.17
+},
+{
+"w": "battle",
+"t": 9.506
+}
+]
+},
+{
+"i": 4,
+"who": "N",
+"tag": "tense",
+"say": "So why would your own soldiers, the men who'd follow you into fire, stop and refuse to take one more step?",
+"t0": 10.261,
+"t1": 16.623,
+"words": [
+{
+"w": "so",
+"t": 10.291
+},
+{
+"w": "why",
+"t": 10.472
+},
+{
+"w": "would",
+"t": 10.713
+},
+{
+"w": "your",
+"t": 11.075
+},
+{
+"w": "own",
+"t": 11.377
+},
+{
+"w": "soldiers",
+"t": 11.618
+},
+{
+"w": "the",
+"t": 12.161
+},
+{
+"w": "men",
+"t": 12.402
+},
+{
+"w": "who'd",
+"t": 12.643
+},
+{
+"w": "follow",
+"t": 12.945
+},
+{
+"w": "you",
+"t": 13.367
+},
+{
+"w": "into",
+"t": 13.608
+},
+{
+"w": "fire",
+"t": 13.91
+},
+{
+"w": "stop",
+"t": 14.211
+},
+{
+"w": "and",
+"t": 14.513
+},
+{
+"w": "refuse",
+"t": 14.754
+},
+{
+"w": "to",
+"t": 15.176
+},
+{
+"w": "take",
+"t": 15.357
+},
+{
+"w": "one",
+"t": 15.659
+},
+{
+"w": "more",
+"t": 15.9
+},
+{
+"w": "step",
+"t": 16.201
+}
+]
+},
+{
+"i": 5,
+"who": "N",
+"tag": "wry",
+"say": "That part comes later.",
+"t0": 16.923,
+"t1": 18.201,
+"words": [
+{
+"w": "that",
+"t": 16.953
+},
+{
+"w": "part",
+"t": 17.209
+},
+{
+"w": "comes",
+"t": 17.466
+},
+{
+"w": "later",
+"t": 17.774
+}
+]
+},
+{
+"i": 6,
+"who": "N",
+"tag": "calm",
+"say": "But right now,",
+"t0": 18.501,
+"t1": 19.411,
+"words": [
+{
+"w": "but",
+"t": 18.531
+},
+{
+"w": "right",
+"t": 18.748
+},
+{
+"w": "now",
+"t": 19.074
+}
+]
+},
+{
+"i": 7,
+"who": "N",
+"tag": "warm",
+"say": "you're a baby in the royal palace of Pella, in Macedonia, in the summer of 356 BC. No sword. No crown. Just a very loud voice.",
+"t0": 19.711,
+"t1": 30.357,
+"words": [
+{
+"w": "you're",
+"t": 19.741
+},
+{
+"w": "a",
+"t": 20.266
+},
+{
+"w": "baby",
+"t": 20.441
+},
+{
+"w": "in",
+"t": 20.878
+},
+{
+"w": "the",
+"t": 21.14
+},
+{
+"w": "royal",
+"t": 21.49
+},
+{
+"w": "palace",
+"t": 22.015
+},
+{
+"w": "of",
+"t": 22.627
+},
+{
+"w": "pella",
+"t": 22.89
+},
+{
+"w": "in",
+"t": 23.415
+},
+{
+"w": "macedonia",
+"t": 23.677
+},
+{
+"w": "in",
+"t": 24.552
+},
+{
+"w": "the",
+"t": 24.814
+},
+{
+"w": "summer",
+"t": 25.164
+},
+{
+"w": "of",
+"t": 25.776
+},
+{
+"w": "356",
+"t": 26.039
+},
+{
+"w": "bc",
+"t": 26.389
+},
+{
+"w": "no",
+"t": 26.651
+},
+{
+"w": "sword",
+"t": 26.914
+},
+{
+"w": "no",
+"t": 27.438
+},
+{
+"w": "crown",
+"t": 27.701
+},
+{
+"w": "just",
+"t": 28.226
+},
+{
+"w": "a",
+"t": 28.663
+},
+{
+"w": "very",
+"t": 28.838
+},
+{
+"w": "loud",
+"t": 29.275
+},
+{
+"w": "voice",
+"t": 29.713
+}
+]
+},
+{
+"i": 8,
+"who": "N",
+"tag": "whisper",
+"say": "Remember that horse.",
+"t0": 30.657,
+"t1": 31.899,
+"words": [
+{
+"w": "remember",
+"t": 30.687
+},
+{
+"w": "that",
+"t": 31.179
+},
+{
+"w": "horse",
+"t": 31.452
+}
+]
+},
+{
+"i": 9,
+"who": "N",
+"tag": "calm",
+"say": "Macedonia isn't Athens. The Athenians call your people barbarians: hill men who drink their wine without water and settle arguments with spears.",
+"t0": 34.699,
+"t1": 44.696,
+"words": [
+{
+"w": "macedonia",
+"t": 34.729
+},
+{
+"w": "isn't",
+"t": 35.428
+},
+{
+"w": "athens",
+"t": 35.777
+},
+{
+"w": "the",
+"t": 36.266
+},
+{
+"w": "athenians",
+"t": 36.545
+},
+{
+"w": "call",
+"t": 37.243
+},
+{
+"w": "your",
+"t": 37.593
+},
+{
+"w": "people",
+"t": 37.942
+},
+{
+"w": "barbarians",
+"t": 38.431
+},
+{
+"w": "hill",
+"t": 39.199
+},
+{
+"w": "men",
+"t": 39.548
+},
+{
+"w": "who",
+"t": 39.827
+},
+{
+"w": "drink",
+"t": 40.107
+},
+{
+"w": "their",
+"t": 40.526
+},
+{
+"w": "wine",
+"t": 40.945
+},
+{
+"w": "without",
+"t": 41.294
+},
+{
+"w": "water",
+"t": 41.853
+},
+{
+"w": "and",
+"t": 42.272
+},
+{
+"w": "settle",
+"t": 42.551
+},
+{
+"w": "arguments",
+"t": 43.04
+},
+{
+"w": "with",
+"t": 43.738
+},
+{
+"w": "spears",
+"t": 44.087
+}
+]
+},
+{
+"i": 10,
+"who": "N",
+"tag": "wry",
+"say": "They're not entirely wrong.",
+"t0": 44.996,
+"t1": 46.371,
+"words": [
+{
+"w": "they're",
+"t": 45.026
+},
+{
+"w": "not",
+"t": 45.356
+},
+{
+"w": "entirely",
+"t": 45.544
+},
+{
+"w": "wrong",
+"t": 45.968
+}
+]
+},
+{
+"i": 11,
+"who": "N",
+"tag": "warm",
+"say": "Life here is hard. Most families farm barley, keep goats and pray for rain. Winters are brutal. A lot of children don't live to see ten.",
+"t0": 46.671,
+"t1": 55.978,
+"words": [
+{
+"w": "life",
+"t": 46.701
+},
+{
+"w": "here",
+"t": 47.05
+},
+{
+"w": "is",
+"t": 47.4
+},
+{
+"w": "hard",
+"t": 47.609
+},
+{
+"w": "most",
+"t": 47.959
+},
+{
+"w": "families",
+"t": 48.308
+},
+{
+"w": "farm",
+"t": 48.937
+},
+{
+"w": "barley",
+"t": 49.287
+},
+{
+"w": "keep",
+"t": 49.776
+},
+{
+"w": "goats",
+"t": 50.126
+},
+{
+"w": "and",
+"t": 50.545
+},
+{
+"w": "pray",
+"t": 50.825
+},
+{
+"w": "for",
+"t": 51.174
+},
+{
+"w": "rain",
+"t": 51.454
+},
+{
+"w": "winters",
+"t": 51.803
+},
+{
+"w": "are",
+"t": 52.363
+},
+{
+"w": "brutal",
+"t": 52.642
+},
+{
+"w": "a",
+"t": 53.132
+},
+{
+"w": "lot",
+"t": 53.271
+},
+{
+"w": "of",
+"t": 53.551
+},
+{
+"w": "children",
+"t": 53.761
+},
+{
+"w": "don't",
+"t": 54.39
+},
+{
+"w": "live",
+"t": 54.739
+},
+{
+"w": "to",
+"t": 55.089
+},
+{
+"w": "see",
+"t": 55.299
+},
+{
+"w": "ten",
+"t": 55.578
+}
+]
+},
+{
+"i": 12,
+"who": "N",
+"tag": "calm",
+"say": "A farmhouse is one room of mud brick on a stone base. One fire in the middle, and the smoke finds its own way out.",
+"t0": 56.278,
+"t1": 63.658,
+"words": [
+{
+"w": "a",
+"t": 56.308
+},
+{
+"w": "farmhouse",
+"t": 56.437
+},
+{
+"w": "is",
+"t": 57.082
+},
+{
+"w": "one",
+"t": 57.276
+},
+{
+"w": "room",
+"t": 57.534
+},
+{
+"w": "of",
+"t": 57.857
+},
+{
+"w": "mud",
+"t": 58.051
+},
+{
+"w": "brick",
+"t": 58.309
+},
+{
+"w": "on",
+"t": 58.696
+},
+{
+"w": "a",
+"t": 58.89
+},
+{
+"w": "stone",
+"t": 59.019
+},
+{
+"w": "base",
+"t": 59.407
+},
+{
+"w": "one",
+"t": 59.729
+},
+{
+"w": "fire",
+"t": 59.988
+},
+{
+"w": "in",
+"t": 60.31
+},
+{
+"w": "the",
+"t": 60.504
+},
+{
+"w": "middle",
+"t": 60.762
+},
+{
+"w": "and",
+"t": 61.214
+},
+{
+"w": "the",
+"t": 61.472
+},
+{
+"w": "smoke",
+"t": 61.731
+},
+{
+"w": "finds",
+"t": 62.118
+},
+{
+"w": "its",
+"t": 62.505
+},
+{
+"w": "own",
+"t": 62.764
+},
+{
+"w": "way",
+"t": 63.022
+},
+{
+"w": "out",
+"t": 63.28
+}
+]
+},
+{
+"i": 13,
+"who": "N",
+"tag": "warm",
+"say": "Breakfast is barley bread dipped in wine. Dinner is barley porridge, cheese and figs. On a good day, a bit of goat.",
+"t0": 63.958,
+"t1": 71.389,
+"words": [
+{
+"w": "breakfast",
+"t": 63.988
+},
+{
+"w": "is",
+"t": 64.644
+},
+{
+"w": "barley",
+"t": 64.841
+},
+{
+"w": "bread",
+"t": 65.3
+},
+{
+"w": "dipped",
+"t": 65.694
+},
+{
+"w": "in",
+"t": 66.153
+},
+{
+"w": "wine",
+"t": 66.35
+},
+{
+"w": "dinner",
+"t": 66.678
+},
+{
+"w": "is",
+"t": 67.137
+},
+{
+"w": "barley",
+"t": 67.334
+},
+{
+"w": "porridge",
+"t": 67.793
+},
+{
+"w": "cheese",
+"t": 68.383
+},
+{
+"w": "and",
+"t": 68.842
+},
+{
+"w": "figs",
+"t": 69.105
+},
+{
+"w": "on",
+"t": 69.433
+},
+{
+"w": "a",
+"t": 69.629
+},
+{
+"w": "good",
+"t": 69.761
+},
+{
+"w": "day",
+"t": 70.089
+},
+{
+"w": "a",
+"t": 70.351
+},
+{
+"w": "bit",
+"t": 70.482
+},
+{
+"w": "of",
+"t": 70.745
+},
+{
+"w": "goat",
+"t": 70.941
+}
+]
+},
+{
+"i": 14,
+"who": "N",
+"tag": "calm",
+"say": "But you're not most children. Your father is King Philip the Second, a man with one eye, a limp and the best army in Greece.",
+"t0": 71.689,
+"t1": 79.103,
+"words": [
+{
+"w": "but",
+"t": 71.719
+},
+{
+"w": "you're",
+"t": 71.961
+},
+{
+"w": "not",
+"t": 72.325
+},
+{
+"w": "most",
+"t": 72.567
+},
+{
+"w": "children",
+"t": 72.869
+},
+{
+"w": "your",
+"t": 73.414
+},
+{
+"w": "father",
+"t": 73.717
+},
+{
+"w": "is",
+"t": 74.14
+},
+{
+"w": "king",
+"t": 74.322
+},
+{
+"w": "philip",
+"t": 74.625
+},
+{
+"w": "the",
+"t": 75.048
+},
+{
+"w": "second",
+"t": 75.29
+},
+{
+"w": "a",
+"t": 75.714
+},
+{
+"w": "man",
+"t": 75.835
+},
+{
+"w": "with",
+"t": 76.077
+},
+{
+"w": "one",
+"t": 76.38
+},
+{
+"w": "eye",
+"t": 76.622
+},
+{
+"w": "a",
+"t": 76.864
+},
+{
+"w": "limp",
+"t": 76.985
+},
+{
+"w": "and",
+"t": 77.288
+},
+{
+"w": "the",
+"t": 77.53
+},
+{
+"w": "best",
+"t": 77.772
+},
+{
+"w": "army",
+"t": 78.075
+},
+{
+"w": "in",
+"t": 78.377
+},
+{
+"w": "greece",
+"t": 78.559
+}
+]
+},
+{
+"i": 15,
+"who": "PHILIP",
+"tag": "shout",
+"say": "Again! Shields up! You fight like farmers!",
+"t0": 79.303,
+"t1": 81.958,
+"words": [
+{
+"w": "again",
+"t": 79.333
+},
+{
+"w": "shields",
+"t": 79.709
+},
+{
+"w": "up",
+"t": 80.21
+},
+{
+"w": "you",
+"t": 80.397
+},
+{
+"w": "fight",
+"t": 80.648
+},
+{
+"w": "like",
+"t": 81.024
+},
+{
+"w": "farmers",
+"t": 81.337
+}
+]
+},
+{
+"i": 16,
+"who": "N",
+"tag": "calm",
+"say": "Your mother is Olympias, a princess from the mountains of Epirus. People say she keeps snakes in her bedroom.",
+"t0": 82.158,
+"t1": 88.715,
+"words": [
+{
+"w": "your",
+"t": 82.188
+},
+{
+"w": "mother",
+"t": 82.487
+},
+{
+"w": "is",
+"t": 82.907
+},
+{
+"w": "olympias",
+"t": 83.086
+},
+{
+"w": "a",
+"t": 83.625
+},
+{
+"w": "princess",
+"t": 83.745
+},
+{
+"w": "from",
+"t": 84.284
+},
+{
+"w": "the",
+"t": 84.583
+},
+{
+"w": "mountains",
+"t": 84.823
+},
+{
+"w": "of",
+"t": 85.421
+},
+{
+"w": "epirus",
+"t": 85.601
+},
+{
+"w": "people",
+"t": 86.02
+},
+{
+"w": "say",
+"t": 86.439
+},
+{
+"w": "she",
+"t": 86.679
+},
+{
+"w": "keeps",
+"t": 86.918
+},
+{
+"w": "snakes",
+"t": 87.278
+},
+{
+"w": "in",
+"t": 87.697
+},
+{
+"w": "her",
+"t": 87.876
+},
+{
+"w": "bedroom",
+"t": 88.116
+}
+]
+},
+{
+"i": 17,
+"who": "OLYMPIAS",
+"tag": "whisper",
+"say": "You are not his son, you know. You are the son of a god.",
+"t0": 88.915,
+"t1": 91.906,
+"words": [
+{
+"w": "you",
+"t": 88.945
+},
+{
+"w": "are",
+"t": 89.155
+},
+{
+"w": "not",
+"t": 89.366
+},
+{
+"w": "his",
+"t": 89.576
+},
+{
+"w": "son",
+"t": 89.787
+},
+{
+"w": "you",
+"t": 89.997
+},
+{
+"w": "know",
+"t": 90.208
+},
+{
+"w": "you",
+"t": 90.471
+},
+{
+"w": "are",
+"t": 90.681
+},
+{
+"w": "the",
+"t": 90.892
+},
+{
+"w": "son",
+"t": 91.102
+},
+{
+"w": "of",
+"t": 91.312
+},
+{
+"w": "a",
+"t": 91.47
+},
+{
+"w": "god",
+"t": 91.575
+}
+]
+},
+{
+"i": 18,
+"who": "N",
+"tag": "wry",
+"say": "She says this a lot. It's going to go to your head.",
+"t0": 92.106,
+"t1": 94.682,
+"words": [
+{
+"w": "she",
+"t": 92.136
+},
+{
+"w": "says",
+"t": 92.334
+},
+{
+"w": "this",
+"t": 92.582
+},
+{
+"w": "a",
+"t": 92.829
+},
+{
+"w": "lot",
+"t": 92.928
+},
+{
+"w": "it's",
+"t": 93.126
+},
+{
+"w": "going",
+"t": 93.324
+},
+{
+"w": "to",
+"t": 93.621
+},
+{
+"w": "go",
+"t": 93.77
+},
+{
+"w": "to",
+"t": 93.918
+},
+{
+"w": "your",
+"t": 94.067
+},
+{
+"w": "head",
+"t": 94.314
+}
+]
+},
+{
+"i": 19,
+"who": "N",
+"tag": "fast",
+"say": "Macedonian boys learn to ride before they can read. They wrestle, they run and they hunt.",
+"t0": 94.982,
+"t1": 100.288,
+"words": [
+{
+"w": "macedonian",
+"t": 95.012
+},
+{
+"w": "boys",
+"t": 95.664
+},
+{
+"w": "learn",
+"t": 95.96
+},
+{
+"w": "to",
+"t": 96.316
+},
+{
+"w": "ride",
+"t": 96.493
+},
+{
+"w": "before",
+"t": 96.79
+},
+{
+"w": "they",
+"t": 97.205
+},
+{
+"w": "can",
+"t": 97.501
+},
+{
+"w": "read",
+"t": 97.738
+},
+{
+"w": "they",
+"t": 98.034
+},
+{
+"w": "wrestle",
+"t": 98.331
+},
+{
+"w": "they",
+"t": 98.805
+},
+{
+"w": "run",
+"t": 99.101
+},
+{
+"w": "and",
+"t": 99.338
+},
+{
+"w": "they",
+"t": 99.575
+},
+{
+"w": "hunt",
+"t": 99.871
+}
+]
+},
+{
+"i": 20,
+"who": "N",
+"tag": "calm",
+"say": "And there's a rule: a man may not lie down at the royal feast until he has killed a wild boar without a net.",
+"t0": 100.588,
+"t1": 107.058,
+"words": [
+{
+"w": "and",
+"t": 100.618
+},
+{
+"w": "there's",
+"t": 100.856
+},
+{
+"w": "a",
+"t": 101.274
+},
+{
+"w": "rule",
+"t": 101.393
+},
+{
+"w": "a",
+"t": 101.691
+},
+{
+"w": "man",
+"t": 101.81
+},
+{
+"w": "may",
+"t": 102.049
+},
+{
+"w": "not",
+"t": 102.287
+},
+{
+"w": "lie",
+"t": 102.526
+},
+{
+"w": "down",
+"t": 102.764
+},
+{
+"w": "at",
+"t": 103.062
+},
+{
+"w": "the",
+"t": 103.241
+},
+{
+"w": "royal",
+"t": 103.48
+},
+{
+"w": "feast",
+"t": 103.837
+},
+{
+"w": "until",
+"t": 104.195
+},
+{
+"w": "he",
+"t": 104.553
+},
+{
+"w": "has",
+"t": 104.732
+},
+{
+"w": "killed",
+"t": 104.97
+},
+{
+"w": "a",
+"t": 105.388
+},
+{
+"w": "wild",
+"t": 105.507
+},
+{
+"w": "boar",
+"t": 105.805
+},
+{
+"w": "without",
+"t": 106.103
+},
+{
+"w": "a",
+"t": 106.58
+},
+{
+"w": "net",
+"t": 106.699
+}
+]
+},
+{
+"i": 21,
+"who": "N",
+"tag": "wry",
+"say": "So until then, you eat standing up.",
+"t0": 107.358,
+"t1": 109.255,
+"words": [
+{
+"w": "so",
+"t": 107.388
+},
+{
+"w": "until",
+"t": 107.542
+},
+{
+"w": "then",
+"t": 107.85
+},
+{
+"w": "you",
+"t": 108.107
+},
+{
+"w": "eat",
+"t": 108.313
+},
+{
+"w": "standing",
+"t": 108.518
+},
+{
+"w": "up",
+"t": 108.981
+}
+]
+},
+{
+"i": 22,
+"who": "N",
+"tag": "calm",
+"say": "You're about twelve when a horse dealer arrives with a huge black stallion. His name is Bucephalus, \"ox head\", for the white mark on his forehead.",
+"t0": 111.755,
+"t1": 121.199,
+"words": [
+{
+"w": "you're",
+"t": 111.785
+},
+{
+"w": "about",
+"t": 112.183
+},
+{
+"w": "twelve",
+"t": 112.581
+},
+{
+"w": "when",
+"t": 113.046
+},
+{
+"w": "a",
+"t": 113.378
+},
+{
+"w": "horse",
+"t": 113.511
+},
+{
+"w": "dealer",
+"t": 113.909
+},
+{
+"w": "arrives",
+"t": 114.374
+},
+{
+"w": "with",
+"t": 114.905
+},
+{
+"w": "a",
+"t": 115.237
+},
+{
+"w": "huge",
+"t": 115.37
+},
+{
+"w": "black",
+"t": 115.702
+},
+{
+"w": "stallion",
+"t": 116.1
+},
+{
+"w": "his",
+"t": 116.697
+},
+{
+"w": "name",
+"t": 116.963
+},
+{
+"w": "is",
+"t": 117.295
+},
+{
+"w": "bucephalus",
+"t": 117.494
+},
+{
+"w": "ox",
+"t": 118.224
+},
+{
+"w": "head",
+"t": 118.423
+},
+{
+"w": "for",
+"t": 118.755
+},
+{
+"w": "the",
+"t": 119.021
+},
+{
+"w": "white",
+"t": 119.287
+},
+{
+"w": "mark",
+"t": 119.685
+},
+{
+"w": "on",
+"t": 120.017
+},
+{
+"w": "his",
+"t": 120.216
+},
+{
+"w": "forehead",
+"t": 120.482
+}
+]
+},
+{
+"i": 23,
+"who": "N",
+"tag": "tense",
+"say": "Nobody can ride him. He rears. He kicks. The king's best riders hit the dirt one by one.",
+"t0": 121.499,
+"t1": 127.393,
+"words": [
+{
+"w": "nobody",
+"t": 121.529
+},
+{
+"w": "can",
+"t": 122.008
+},
+{
+"w": "ride",
+"t": 122.281
+},
+{
+"w": "him",
+"t": 122.623
+},
+{
+"w": "he",
+"t": 122.897
+},
+{
+"w": "rears",
+"t": 123.102
+},
+{
+"w": "he",
+"t": 123.512
+},
+{
+"w": "kicks",
+"t": 123.717
+},
+{
+"w": "the",
+"t": 124.127
+},
+{
+"w": "king's",
+"t": 124.401
+},
+{
+"w": "best",
+"t": 124.811
+},
+{
+"w": "riders",
+"t": 125.153
+},
+{
+"w": "hit",
+"t": 125.632
+},
+{
+"w": "the",
+"t": 125.905
+},
+{
+"w": "dirt",
+"t": 126.179
+},
+{
+"w": "one",
+"t": 126.521
+},
+{
+"w": "by",
+"t": 126.794
+},
+{
+"w": "one",
+"t": 126.999
+}
+]
+},
+{
+"i": 24,
+"who": "PHILIP",
+"tag": "shout",
+"say": "Take him away. The beast is useless.",
+"t0": 127.593,
+"t1": 130.125,
+"words": [
+{
+"w": "take",
+"t": 127.623
+},
+{
+"w": "him",
+"t": 127.963
+},
+{
+"w": "away",
+"t": 128.235
+},
+{
+"w": "the",
+"t": 128.576
+},
+{
+"w": "beast",
+"t": 128.848
+},
+{
+"w": "is",
+"t": 129.257
+},
+{
+"w": "useless",
+"t": 129.461
+}
+]
+},
+{
+"i": 25,
+"who": "ALEX_Y",
+"tag": "fast",
+"say": "Wait! I can ride him.",
+"t0": 130.325,
+"t1": 131.361,
+"words": [
+{
+"w": "wait",
+"t": 130.355
+},
+{
+"w": "i",
+"t": 130.577
+},
+{
+"w": "can",
+"t": 130.665
+},
+{
+"w": "ride",
+"t": 130.843
+},
+{
+"w": "him",
+"t": 131.064
+}
+]
+},
+{
+"i": 26,
+"who": "PHILIP",
+"tag": "wry",
+"say": "And if you can't?",
+"t0": 131.561,
+"t1": 132.812,
+"words": [
+{
+"w": "and",
+"t": 131.591
+},
+{
+"w": "if",
+"t": 131.867
+},
+{
+"w": "you",
+"t": 132.073
+},
+{
+"w": "can't",
+"t": 132.348
+}
+]
+},
+{
+"i": 27,
+"who": "ALEX_Y",
+"tag": "calm",
+"say": "Then I'll pay for him myself.",
+"t0": 133.012,
+"t1": 134.511,
+"words": [
+{
+"w": "then",
+"t": 133.042
+},
+{
+"w": "i'll",
+"t": 133.283
+},
+{
+"w": "pay",
+"t": 133.476
+},
+{
+"w": "for",
+"t": 133.669
+},
+{
+"w": "him",
+"t": 133.861
+},
+{
+"w": "myself",
+"t": 134.054
+}
+]
+},
+{
+"i": 28,
+"who": "N",
+"tag": "tense",
+"say": "The whole court laughs. But you've noticed something they haven't. The horse isn't wild. He's scared of his own shadow.",
+"t0": 134.711,
+"t1": 141.038,
+"words": [
+{
+"w": "the",
+"t": 134.741
+},
+{
+"w": "whole",
+"t": 134.962
+},
+{
+"w": "court",
+"t": 135.293
+},
+{
+"w": "laughs",
+"t": 135.624
+},
+{
+"w": "but",
+"t": 136.01
+},
+{
+"w": "you've",
+"t": 136.23
+},
+{
+"w": "noticed",
+"t": 136.561
+},
+{
+"w": "something",
+"t": 137.002
+},
+{
+"w": "they",
+"t": 137.554
+},
+{
+"w": "haven't",
+"t": 137.83
+},
+{
+"w": "the",
+"t": 138.216
+},
+{
+"w": "horse",
+"t": 138.436
+},
+{
+"w": "isn't",
+"t": 138.767
+},
+{
+"w": "wild",
+"t": 139.043
+},
+{
+"w": "he's",
+"t": 139.319
+},
+{
+"w": "scared",
+"t": 139.539
+},
+{
+"w": "of",
+"t": 139.925
+},
+{
+"w": "his",
+"t": 140.091
+},
+{
+"w": "own",
+"t": 140.311
+},
+{
+"w": "shadow",
+"t": 140.532
+}
+]
+},
+{
+"i": 29,
+"who": "N",
+"tag": "calm",
+"say": "So you turn his head into the sun. The shadow falls behind him. You speak softly, swing up on his back, and let him run.",
+"t0": 141.338,
+"t1": 148.622,
+"words": [
+{
+"w": "so",
+"t": 141.368
+},
+{
+"w": "you",
+"t": 141.553
+},
+{
+"w": "turn",
+"t": 141.799
+},
+{
+"w": "his",
+"t": 142.106
+},
+{
+"w": "head",
+"t": 142.352
+},
+{
+"w": "into",
+"t": 142.66
+},
+{
+"w": "the",
+"t": 142.967
+},
+{
+"w": "sun",
+"t": 143.213
+},
+{
+"w": "the",
+"t": 143.459
+},
+{
+"w": "shadow",
+"t": 143.705
+},
+{
+"w": "falls",
+"t": 144.136
+},
+{
+"w": "behind",
+"t": 144.505
+},
+{
+"w": "him",
+"t": 144.935
+},
+{
+"w": "you",
+"t": 145.181
+},
+{
+"w": "speak",
+"t": 145.427
+},
+{
+"w": "softly",
+"t": 145.796
+},
+{
+"w": "swing",
+"t": 146.227
+},
+{
+"w": "up",
+"t": 146.596
+},
+{
+"w": "on",
+"t": 146.78
+},
+{
+"w": "his",
+"t": 146.965
+},
+{
+"w": "back",
+"t": 147.211
+},
+{
+"w": "and",
+"t": 147.518
+},
+{
+"w": "let",
+"t": 147.764
+},
+{
+"w": "him",
+"t": 148.01
+},
+{
+"w": "run",
+"t": 148.256
+}
+]
+},
+{
+"i": 30,
+"who": "N",
+"tag": "awe",
+"say": "When you ride back, your father is crying.",
+"t0": 148.922,
+"t1": 151.16,
+"words": [
+{
+"w": "when",
+"t": 148.952
+},
+{
+"w": "you",
+"t": 149.207
+},
+{
+"w": "ride",
+"t": 149.411
+},
+{
+"w": "back",
+"t": 149.665
+},
+{
+"w": "your",
+"t": 149.92
+},
+{
+"w": "father",
+"t": 150.175
+},
+{
+"w": "is",
+"t": 150.531
+},
+{
+"w": "crying",
+"t": 150.684
+}
+]
+},
+{
+"i": 31,
+"who": "PHILIP",
+"tag": "warm",
+"say": "My son, find a kingdom big enough for you. Macedonia is too small.",
+"t0": 151.36,
+"t1": 155.971,
+"words": [
+{
+"w": "my",
+"t": 151.39
+},
+{
+"w": "son",
+"t": 151.6
+},
+{
+"w": "find",
+"t": 151.878
+},
+{
+"w": "a",
+"t": 152.227
+},
+{
+"w": "kingdom",
+"t": 152.366
+},
+{
+"w": "big",
+"t": 152.924
+},
+{
+"w": "enough",
+"t": 153.203
+},
+{
+"w": "for",
+"t": 153.69
+},
+{
+"w": "you",
+"t": 153.969
+},
+{
+"w": "macedonia",
+"t": 154.248
+},
+{
+"w": "is",
+"t": 154.945
+},
+{
+"w": "too",
+"t": 155.154
+},
+{
+"w": "small",
+"t": 155.433
+}
+]
+},
+{
+"i": 32,
+"who": "N",
+"tag": "warm",
+"say": "Bucephalus will carry you for almost twenty years.",
+"t0": 156.171,
+"t1": 159.051,
+"words": [
+{
+"w": "bucephalus",
+"t": 156.201
+},
+{
+"w": "will",
+"t": 156.802
+},
+{
+"w": "carry",
+"t": 157.075
+},
+{
+"w": "you",
+"t": 157.402
+},
+{
+"w": "for",
+"t": 157.621
+},
+{
+"w": "almost",
+"t": 157.839
+},
+{
+"w": "twenty",
+"t": 158.221
+},
+{
+"w": "years",
+"t": 158.604
+}
+]
+},
+{
+"i": 33,
+"who": "N",
+"tag": "calm",
+"say": "At thirteen, your father hires the smartest man alive to teach you. His name is Aristotle.",
+"t0": 161.551,
+"t1": 167.608,
+"words": [
+{
+"w": "at",
+"t": 161.581
+},
+{
+"w": "thirteen",
+"t": 161.783
+},
+{
+"w": "your",
+"t": 162.387
+},
+{
+"w": "father",
+"t": 162.722
+},
+{
+"w": "hires",
+"t": 163.192
+},
+{
+"w": "the",
+"t": 163.595
+},
+{
+"w": "smartest",
+"t": 163.863
+},
+{
+"w": "man",
+"t": 164.468
+},
+{
+"w": "alive",
+"t": 164.736
+},
+{
+"w": "to",
+"t": 165.139
+},
+{
+"w": "teach",
+"t": 165.34
+},
+{
+"w": "you",
+"t": 165.743
+},
+{
+"w": "his",
+"t": 166.011
+},
+{
+"w": "name",
+"t": 166.28
+},
+{
+"w": "is",
+"t": 166.615
+},
+{
+"w": "aristotle",
+"t": 166.817
+}
+]
+},
+{
+"i": 34,
+"who": "ARISTOTLE",
+"tag": "calm",
+"say": "Tell me, Alexander. What makes a man great?",
+"t0": 167.808,
+"t1": 170.889,
+"words": [
+{
+"w": "tell",
+"t": 167.838
+},
+{
+"w": "me",
+"t": 168.195
+},
+{
+"w": "alexander",
+"t": 168.41
+},
+{
+"w": "what",
+"t": 169.125
+},
+{
+"w": "makes",
+"t": 169.482
+},
+{
+"w": "a",
+"t": 169.911
+},
+{
+"w": "man",
+"t": 170.054
+},
+{
+"w": "great",
+"t": 170.34
+}
+]
+},
+{
+"i": 35,
+"who": "ALEX_Y",
+"tag": "fast",
+"say": "Winning.",
+"t0": 171.089,
+"t1": 171.643,
+"words": [
+{
+"w": "winning",
+"t": 171.119
+}
+]
+},
+{
+"i": 36,
+"who": "ARISTOTLE",
+"tag": "wry",
+"say": "Wrong. Try again tomorrow.",
+"t0": 171.843,
+"t1": 174.22,
+"words": [
+{
+"w": "wrong",
+"t": 171.873
+},
+{
+"w": "try",
+"t": 172.408
+},
+{
+"w": "again",
+"t": 172.764
+},
+{
+"w": "tomorrow",
+"t": 173.298
+}
+]
+},
+{
+"i": 37,
+"who": "N",
+"tag": "calm",
+"say": "For three years, in a quiet school at Mieza, you study medicine, plants, animals, poetry and the stars.",
+"t0": 174.42,
+"t1": 180.826,
+"words": [
+{
+"w": "for",
+"t": 174.45
+},
+{
+"w": "three",
+"t": 174.705
+},
+{
+"w": "years",
+"t": 175.088
+},
+{
+"w": "in",
+"t": 175.471
+},
+{
+"w": "a",
+"t": 175.663
+},
+{
+"w": "quiet",
+"t": 175.791
+},
+{
+"w": "school",
+"t": 176.174
+},
+{
+"w": "at",
+"t": 176.62
+},
+{
+"w": "mieza",
+"t": 176.812
+},
+{
+"w": "you",
+"t": 177.195
+},
+{
+"w": "study",
+"t": 177.45
+},
+{
+"w": "medicine",
+"t": 177.833
+},
+{
+"w": "plants",
+"t": 178.408
+},
+{
+"w": "animals",
+"t": 178.855
+},
+{
+"w": "poetry",
+"t": 179.365
+},
+{
+"w": "and",
+"t": 179.812
+},
+{
+"w": "the",
+"t": 180.067
+},
+{
+"w": "stars",
+"t": 180.323
+}
+]
+},
+{
+"i": 38,
+"who": "N",
+"tag": "warm",
+"say": "Your favourite book is Homer's Iliad, the story of the hero Achilles. You sleep with a copy under your pillow.",
+"t0": 181.126,
+"t1": 188.111,
+"words": [
+{
+"w": "your",
+"t": 181.156
+},
+{
+"w": "favourite",
+"t": 181.475
+},
+{
+"w": "book",
+"t": 182.114
+},
+{
+"w": "is",
+"t": 182.433
+},
+{
+"w": "homer's",
+"t": 182.625
+},
+{
+"w": "iliad",
+"t": 183.072
+},
+{
+"w": "the",
+"t": 183.455
+},
+{
+"w": "story",
+"t": 183.711
+},
+{
+"w": "of",
+"t": 184.094
+},
+{
+"w": "the",
+"t": 184.286
+},
+{
+"w": "hero",
+"t": 184.541
+},
+{
+"w": "achilles",
+"t": 184.861
+},
+{
+"w": "you",
+"t": 185.436
+},
+{
+"w": "sleep",
+"t": 185.691
+},
+{
+"w": "with",
+"t": 186.074
+},
+{
+"w": "a",
+"t": 186.394
+},
+{
+"w": "copy",
+"t": 186.522
+},
+{
+"w": "under",
+"t": 186.841
+},
+{
+"w": "your",
+"t": 187.224
+},
+{
+"w": "pillow",
+"t": 187.544
+}
+]
+},
+{
+"i": 39,
+"who": "N",
+"tag": "whisper",
+"say": "Next to a dagger.",
+"t0": 188.411,
+"t1": 189.514,
+"words": [
+{
+"w": "next",
+"t": 188.441
+},
+{
+"w": "to",
+"t": 188.721
+},
+{
+"w": "a",
+"t": 188.889
+},
+{
+"w": "dagger",
+"t": 189.001
+}
+]
+},
+{
+"i": 40,
+"who": "N",
+"tag": "calm",
+"say": "Your classmates are the sons of nobles. One of them is Hephaestion. He'll become your closest friend for the rest of your life.",
+"t0": 189.814,
+"t1": 197.492,
+"words": [
+{
+"w": "your",
+"t": 189.844
+},
+{
+"w": "classmates",
+"t": 190.147
+},
+{
+"w": "are",
+"t": 190.815
+},
+{
+"w": "the",
+"t": 191.058
+},
+{
+"w": "sons",
+"t": 191.301
+},
+{
+"w": "of",
+"t": 191.604
+},
+{
+"w": "nobles",
+"t": 191.787
+},
+{
+"w": "one",
+"t": 192.212
+},
+{
+"w": "of",
+"t": 192.454
+},
+{
+"w": "them",
+"t": 192.637
+},
+{
+"w": "is",
+"t": 192.94
+},
+{
+"w": "hephaestion",
+"t": 193.122
+},
+{
+"w": "he'll",
+"t": 193.851
+},
+{
+"w": "become",
+"t": 194.154
+},
+{
+"w": "your",
+"t": 194.579
+},
+{
+"w": "closest",
+"t": 194.883
+},
+{
+"w": "friend",
+"t": 195.369
+},
+{
+"w": "for",
+"t": 195.794
+},
+{
+"w": "the",
+"t": 196.037
+},
+{
+"w": "rest",
+"t": 196.279
+},
+{
+"w": "of",
+"t": 196.583
+},
+{
+"w": "your",
+"t": 196.765
+},
+{
+"w": "life",
+"t": 197.069
+}
+]
+},
+{
+"i": 41,
+"who": "N",
+"tag": "fast",
+"say": "At sixteen, your father leaves you in charge of the kingdom while he's away at war. A tribe in the north rebels. You crush them and found your first city.",
+"t0": 199.992,
+"t1": 208.445,
+"words": [
+{
+"w": "at",
+"t": 200.022
+},
+{
+"w": "sixteen",
+"t": 200.188
+},
+{
+"w": "your",
+"t": 200.631
+},
+{
+"w": "father",
+"t": 200.908
+},
+{
+"w": "leaves",
+"t": 201.295
+},
+{
+"w": "you",
+"t": 201.683
+},
+{
+"w": "in",
+"t": 201.904
+},
+{
+"w": "charge",
+"t": 202.07
+},
+{
+"w": "of",
+"t": 202.458
+},
+{
+"w": "the",
+"t": 202.624
+},
+{
+"w": "kingdom",
+"t": 202.845
+},
+{
+"w": "while",
+"t": 203.288
+},
+{
+"w": "he's",
+"t": 203.62
+},
+{
+"w": "away",
+"t": 203.841
+},
+{
+"w": "at",
+"t": 204.118
+},
+{
+"w": "war",
+"t": 204.284
+},
+{
+"w": "a",
+"t": 204.506
+},
+{
+"w": "tribe",
+"t": 204.616
+},
+{
+"w": "in",
+"t": 204.949
+},
+{
+"w": "the",
+"t": 205.115
+},
+{
+"w": "north",
+"t": 205.336
+},
+{
+"w": "rebels",
+"t": 205.668
+},
+{
+"w": "you",
+"t": 206.056
+},
+{
+"w": "crush",
+"t": 206.277
+},
+{
+"w": "them",
+"t": 206.609
+},
+{
+"w": "and",
+"t": 206.886
+},
+{
+"w": "found",
+"t": 207.107
+},
+{
+"w": "your",
+"t": 207.439
+},
+{
+"w": "first",
+"t": 207.716
+},
+{
+"w": "city",
+"t": 208.048
+}
+]
+},
+{
+"i": 42,
+"who": "N",
+"tag": "wry",
+"say": "You name it after yourself. It won't be the last time.",
+"t0": 208.745,
+"t1": 211.737,
+"words": [
+{
+"w": "you",
+"t": 208.775
+},
+{
+"w": "name",
+"t": 208.994
+},
+{
+"w": "it",
+"t": 209.267
+},
+{
+"w": "after",
+"t": 209.431
+},
+{
+"w": "yourself",
+"t": 209.759
+},
+{
+"w": "it",
+"t": 210.251
+},
+{
+"w": "won't",
+"t": 210.415
+},
+{
+"w": "be",
+"t": 210.688
+},
+{
+"w": "the",
+"t": 210.852
+},
+{
+"w": "last",
+"t": 211.071
+},
+{
+"w": "time",
+"t": 211.344
+}
+]
+},
+{
+"i": 43,
+"who": "N",
+"tag": "tense",
+"say": "At eighteen, you ride into your first great battle, at Chaeronea, against Athens and Thebes.",
+"t0": 212.037,
+"t1": 217.317,
+"words": [
+{
+"w": "at",
+"t": 212.067
+},
+{
+"w": "eighteen",
+"t": 212.24
+},
+{
+"w": "you",
+"t": 212.759
+},
+{
+"w": "ride",
+"t": 212.99
+},
+{
+"w": "into",
+"t": 213.278
+},
+{
+"w": "your",
+"t": 213.566
+},
+{
+"w": "first",
+"t": 213.854
+},
+{
+"w": "great",
+"t": 214.2
+},
+{
+"w": "battle",
+"t": 214.546
+},
+{
+"w": "at",
+"t": 214.949
+},
+{
+"w": "chaeronea",
+"t": 215.122
+},
+{
+"w": "against",
+"t": 215.699
+},
+{
+"w": "athens",
+"t": 216.16
+},
+{
+"w": "and",
+"t": 216.563
+},
+{
+"w": "thebes",
+"t": 216.794
+}
+]
+},
+{
+"i": 44,
+"who": "PHILIP",
+"tag": "shout",
+"say": "Alexander! The left wing is yours!",
+"t0": 217.517,
+"t1": 220.056,
+"words": [
+{
+"w": "alexander",
+"t": 217.547
+},
+{
+"w": "the",
+"t": 218.271
+},
+{
+"w": "left",
+"t": 218.561
+},
+{
+"w": "wing",
+"t": 218.923
+},
+{
+"w": "is",
+"t": 219.285
+},
+{
+"w": "yours",
+"t": 219.502
+}
+]
+},
+{
+"i": 45,
+"who": "N",
+"tag": "shout",
+"say": "You lead the cavalry straight into the Sacred Band of Thebes, three hundred of the best soldiers in Greece.",
+"t0": 220.256,
+"t1": 226.308,
+"words": [
+{
+"w": "you",
+"t": 220.286
+},
+{
+"w": "lead",
+"t": 220.509
+},
+{
+"w": "the",
+"t": 220.787
+},
+{
+"w": "cavalry",
+"t": 221.01
+},
+{
+"w": "straight",
+"t": 221.455
+},
+{
+"w": "into",
+"t": 221.956
+},
+{
+"w": "the",
+"t": 222.235
+},
+{
+"w": "sacred",
+"t": 222.458
+},
+{
+"w": "band",
+"t": 222.847
+},
+{
+"w": "of",
+"t": 223.126
+},
+{
+"w": "thebes",
+"t": 223.293
+},
+{
+"w": "three",
+"t": 223.682
+},
+{
+"w": "hundred",
+"t": 224.017
+},
+{
+"w": "of",
+"t": 224.462
+},
+{
+"w": "the",
+"t": 224.629
+},
+{
+"w": "best",
+"t": 224.852
+},
+{
+"w": "soldiers",
+"t": 225.13
+},
+{
+"w": "in",
+"t": 225.631
+},
+{
+"w": "greece",
+"t": 225.798
+}
+]
+},
+{
+"i": 46,
+"who": "N",
+"tag": "sad",
+"say": "By sunset, they're gone. Greece belongs to your father.",
+"t0": 226.608,
+"t1": 230.017,
+"words": [
+{
+"w": "by",
+"t": 226.638
+},
+{
+"w": "sunset",
+"t": 226.826
+},
+{
+"w": "they're",
+"t": 227.265
+},
+{
+"w": "gone",
+"t": 227.704
+},
+{
+"w": "greece",
+"t": 228.017
+},
+{
+"w": "belongs",
+"t": 228.456
+},
+{
+"w": "to",
+"t": 228.957
+},
+{
+"w": "your",
+"t": 229.145
+},
+{
+"w": "father",
+"t": 229.459
+}
+]
+},
+{
+"i": 47,
+"who": "N",
+"tag": "tense",
+"say": "But two years later, at a wedding in the theatre at Aegae, one of Philip's own bodyguards steps forward with a knife.",
+"t0": 230.317,
+"t1": 236.898,
+"words": [
+{
+"w": "but",
+"t": 230.347
+},
+{
+"w": "two",
+"t": 230.573
+},
+{
+"w": "years",
+"t": 230.799
+},
+{
+"w": "later",
+"t": 231.137
+},
+{
+"w": "at",
+"t": 231.476
+},
+{
+"w": "a",
+"t": 231.645
+},
+{
+"w": "wedding",
+"t": 231.758
+},
+{
+"w": "in",
+"t": 232.209
+},
+{
+"w": "the",
+"t": 232.378
+},
+{
+"w": "theatre",
+"t": 232.604
+},
+{
+"w": "at",
+"t": 233.055
+},
+{
+"w": "aegae",
+"t": 233.224
+},
+{
+"w": "one",
+"t": 233.563
+},
+{
+"w": "of",
+"t": 233.789
+},
+{
+"w": "philip's",
+"t": 233.958
+},
+{
+"w": "own",
+"t": 234.409
+},
+{
+"w": "bodyguards",
+"t": 234.635
+},
+{
+"w": "steps",
+"t": 235.255
+},
+{
+"w": "forward",
+"t": 235.594
+},
+{
+"w": "with",
+"t": 236.045
+},
+{
+"w": "a",
+"t": 236.327
+},
+{
+"w": "knife",
+"t": 236.44
+}
+]
+},
+{
+"i": 48,
+"who": "N",
+"tag": "whisper",
+"say": "Your father is dead.",
+"t0": 237.198,
+"t1": 238.483,
+"words": [
+{
+"w": "your",
+"t": 237.228
+},
+{
+"w": "father",
+"t": 237.512
+},
+{
+"w": "is",
+"t": 237.909
+},
+{
+"w": "dead",
+"t": 238.079
+}
+]
+},
+{
+"i": 49,
+"who": "N",
+"tag": "calm",
+"say": "You're twenty years old. And now you're king.",
+"t0": 239.483,
+"t1": 241.757,
+"words": [
+{
+"w": "you're",
+"t": 239.513
+},
+{
+"w": "twenty",
+"t": 239.816
+},
+{
+"w": "years",
+"t": 240.17
+},
+{
+"w": "old",
+"t": 240.474
+},
+{
+"w": "and",
+"t": 240.676
+},
+{
+"w": "now",
+"t": 240.879
+},
+{
+"w": "you're",
+"t": 241.081
+},
+{
+"w": "king",
+"t": 241.384
+}
+]
+},
+{
+"i": 50,
+"who": "N",
+"tag": "calm",
+"say": "Everyone expects the new boy king to fail. The Greek cities rebel. Thebes revolts.",
+"t0": 244.257,
+"t1": 249.654,
+"words": [
+{
+"w": "everyone",
+"t": 244.287
+},
+{
+"w": "expects",
+"t": 244.878
+},
+{
+"w": "the",
+"t": 245.402
+},
+{
+"w": "new",
+"t": 245.665
+},
+{
+"w": "boy",
+"t": 245.927
+},
+{
+"w": "king",
+"t": 246.189
+},
+{
+"w": "to",
+"t": 246.517
+},
+{
+"w": "fail",
+"t": 246.714
+},
+{
+"w": "the",
+"t": 247.042
+},
+{
+"w": "greek",
+"t": 247.304
+},
+{
+"w": "cities",
+"t": 247.698
+},
+{
+"w": "rebel",
+"t": 248.157
+},
+{
+"w": "thebes",
+"t": 248.55
+},
+{
+"w": "revolts",
+"t": 249.009
+}
+]
+},
+{
+"i": 51,
+"who": "N",
+"tag": "sad",
+"say": "You burn Thebes to the ground, and the rest of Greece goes very quiet.",
+"t0": 249.954,
+"t1": 254.142,
+"words": [
+{
+"w": "you",
+"t": 249.984
+},
+{
+"w": "burn",
+"t": 250.218
+},
+{
+"w": "thebes",
+"t": 250.511
+},
+{
+"w": "to",
+"t": 250.92
+},
+{
+"w": "the",
+"t": 251.096
+},
+{
+"w": "ground",
+"t": 251.33
+},
+{
+"w": "and",
+"t": 251.74
+},
+{
+"w": "the",
+"t": 251.974
+},
+{
+"w": "rest",
+"t": 252.208
+},
+{
+"w": "of",
+"t": 252.501
+},
+{
+"w": "greece",
+"t": 252.676
+},
+{
+"w": "goes",
+"t": 253.086
+},
+{
+"w": "very",
+"t": 253.379
+},
+{
+"w": "quiet",
+"t": 253.671
+}
+]
+},
+{
+"i": 52,
+"who": "N",
+"tag": "fast",
+"say": "In 334 BC, you cross into Asia with about forty thousand men to take on the biggest empire on Earth: Persia.",
+"t0": 254.442,
+"t1": 262.435,
+"words": [
+{
+"w": "in",
+"t": 254.472
+},
+{
+"w": "334",
+"t": 254.694
+},
+{
+"w": "bc",
+"t": 254.99
+},
+{
+"w": "you",
+"t": 255.212
+},
+{
+"w": "cross",
+"t": 255.508
+},
+{
+"w": "into",
+"t": 255.952
+},
+{
+"w": "asia",
+"t": 256.322
+},
+{
+"w": "with",
+"t": 256.692
+},
+{
+"w": "about",
+"t": 257.062
+},
+{
+"w": "forty",
+"t": 257.506
+},
+{
+"w": "thousand",
+"t": 257.95
+},
+{
+"w": "men",
+"t": 258.616
+},
+{
+"w": "to",
+"t": 258.911
+},
+{
+"w": "take",
+"t": 259.133
+},
+{
+"w": "on",
+"t": 259.503
+},
+{
+"w": "the",
+"t": 259.725
+},
+{
+"w": "biggest",
+"t": 260.021
+},
+{
+"w": "empire",
+"t": 260.613
+},
+{
+"w": "on",
+"t": 261.131
+},
+{
+"w": "earth",
+"t": 261.353
+},
+{
+"w": "persia",
+"t": 261.797
+}
+]
+},
+{
+"i": 53,
+"who": "N",
+"tag": "awe",
+"say": "As your ship reaches the shore, you throw a spear into the sand.",
+"t0": 262.735,
+"t1": 266.482,
+"words": [
+{
+"w": "as",
+"t": 262.765
+},
+{
+"w": "your",
+"t": 262.936
+},
+{
+"w": "ship",
+"t": 263.221
+},
+{
+"w": "reaches",
+"t": 263.507
+},
+{
+"w": "the",
+"t": 263.964
+},
+{
+"w": "shore",
+"t": 264.192
+},
+{
+"w": "you",
+"t": 264.535
+},
+{
+"w": "throw",
+"t": 264.763
+},
+{
+"w": "a",
+"t": 265.106
+},
+{
+"w": "spear",
+"t": 265.22
+},
+{
+"w": "into",
+"t": 265.562
+},
+{
+"w": "the",
+"t": 265.848
+},
+{
+"w": "sand",
+"t": 266.076
+}
+]
+},
+{
+"i": 54,
+"who": "ALEXANDER",
+"tag": "shout",
+"say": "Asia is won by the spear!",
+"t0": 266.682,
+"t1": 268.02,
+"words": [
+{
+"w": "asia",
+"t": 266.712
+},
+{
+"w": "is",
+"t": 266.95
+},
+{
+"w": "won",
+"t": 267.092
+},
+{
+"w": "by",
+"t": 267.282
+},
+{
+"w": "the",
+"t": 267.425
+},
+{
+"w": "spear",
+"t": 267.615
+}
+]
+},
+{
+"i": 55,
+"who": "N",
+"tag": "tense",
+"say": "Your soldiers fight in the phalanx: sixteen men deep, each holding a pike almost six metres long. From the front, it looks like a wall of spikes walking towards you.",
+"t0": 268.22,
+"t1": 278.471,
+"words": [
+{
+"w": "your",
+"t": 268.25
+},
+{
+"w": "soldiers",
+"t": 268.564
+},
+{
+"w": "fight",
+"t": 269.128
+},
+{
+"w": "in",
+"t": 269.505
+},
+{
+"w": "the",
+"t": 269.693
+},
+{
+"w": "phalanx",
+"t": 269.944
+},
+{
+"w": "sixteen",
+"t": 270.446
+},
+{
+"w": "men",
+"t": 270.948
+},
+{
+"w": "deep",
+"t": 271.199
+},
+{
+"w": "each",
+"t": 271.512
+},
+{
+"w": "holding",
+"t": 271.826
+},
+{
+"w": "a",
+"t": 272.328
+},
+{
+"w": "pike",
+"t": 272.453
+},
+{
+"w": "almost",
+"t": 272.767
+},
+{
+"w": "six",
+"t": 273.206
+},
+{
+"w": "metres",
+"t": 273.457
+},
+{
+"w": "long",
+"t": 273.896
+},
+{
+"w": "from",
+"t": 274.21
+},
+{
+"w": "the",
+"t": 274.524
+},
+{
+"w": "front",
+"t": 274.775
+},
+{
+"w": "it",
+"t": 275.151
+},
+{
+"w": "looks",
+"t": 275.339
+},
+{
+"w": "like",
+"t": 275.716
+},
+{
+"w": "a",
+"t": 276.029
+},
+{
+"w": "wall",
+"t": 276.155
+},
+{
+"w": "of",
+"t": 276.469
+},
+{
+"w": "spikes",
+"t": 276.657
+},
+{
+"w": "walking",
+"t": 277.096
+},
+{
+"w": "towards",
+"t": 277.598
+},
+{
+"w": "you",
+"t": 278.1
+}
+]
+},
+{
+"i": 56,
+"who": "N",
+"tag": "calm",
+"say": "They march around twenty-five kilometres a day, carry their own gear and eat barley, olives and whatever they can find.",
+"t0": 278.771,
+"t1": 285.942,
+"words": [
+{
+"w": "they",
+"t": 278.801
+},
+{
+"w": "march",
+"t": 279.103
+},
+{
+"w": "around",
+"t": 279.466
+},
+{
+"w": "twenty-five",
+"t": 279.89
+},
+{
+"w": "kilometres",
+"t": 280.556
+},
+{
+"w": "a",
+"t": 281.222
+},
+{
+"w": "day",
+"t": 281.343
+},
+{
+"w": "carry",
+"t": 281.585
+},
+{
+"w": "their",
+"t": 281.948
+},
+{
+"w": "own",
+"t": 282.311
+},
+{
+"w": "gear",
+"t": 282.553
+},
+{
+"w": "and",
+"t": 282.856
+},
+{
+"w": "eat",
+"t": 283.098
+},
+{
+"w": "barley",
+"t": 283.34
+},
+{
+"w": "olives",
+"t": 283.764
+},
+{
+"w": "and",
+"t": 284.188
+},
+{
+"w": "whatever",
+"t": 284.43
+},
+{
+"w": "they",
+"t": 284.975
+},
+{
+"w": "can",
+"t": 285.277
+},
+{
+"w": "find",
+"t": 285.519
+}
+]
+},
+{
+"i": 57,
+"who": "N",
+"tag": "wry",
+"say": "Your father banned most of the baggage carts. Carts are slow. So every man is his own mule.",
+"t0": 286.242,
+"t1": 291.86,
+"words": [
+{
+"w": "your",
+"t": 286.272
+},
+{
+"w": "father",
+"t": 286.579
+},
+{
+"w": "banned",
+"t": 287.009
+},
+{
+"w": "most",
+"t": 287.439
+},
+{
+"w": "of",
+"t": 287.746
+},
+{
+"w": "the",
+"t": 287.931
+},
+{
+"w": "baggage",
+"t": 288.177
+},
+{
+"w": "carts",
+"t": 288.668
+},
+{
+"w": "carts",
+"t": 289.037
+},
+{
+"w": "are",
+"t": 289.405
+},
+{
+"w": "slow",
+"t": 289.651
+},
+{
+"w": "so",
+"t": 289.958
+},
+{
+"w": "every",
+"t": 290.143
+},
+{
+"w": "man",
+"t": 290.511
+},
+{
+"w": "is",
+"t": 290.757
+},
+{
+"w": "his",
+"t": 290.941
+},
+{
+"w": "own",
+"t": 291.187
+},
+{
+"w": "mule",
+"t": 291.433
+}
+]
+},
+{
+"i": 58,
+"who": "N",
+"tag": "tense",
+"say": "Get wounded, and the army doctor washes the cut with wine, stitches it, and hopes for the best.",
+"t0": 292.16,
+"t1": 297.666,
+"words": [
+{
+"w": "get",
+"t": 292.19
+},
+{
+"w": "wounded",
+"t": 292.423
+},
+{
+"w": "and",
+"t": 292.888
+},
+{
+"w": "the",
+"t": 293.121
+},
+{
+"w": "army",
+"t": 293.354
+},
+{
+"w": "doctor",
+"t": 293.645
+},
+{
+"w": "washes",
+"t": 294.053
+},
+{
+"w": "the",
+"t": 294.46
+},
+{
+"w": "cut",
+"t": 294.693
+},
+{
+"w": "with",
+"t": 294.926
+},
+{
+"w": "wine",
+"t": 295.217
+},
+{
+"w": "stitches",
+"t": 295.508
+},
+{
+"w": "it",
+"t": 296.032
+},
+{
+"w": "and",
+"t": 296.207
+},
+{
+"w": "hopes",
+"t": 296.44
+},
+{
+"w": "for",
+"t": 296.789
+},
+{
+"w": "the",
+"t": 297.022
+},
+{
+"w": "best",
+"t": 297.255
+}
+]
+},
+{
+"i": 59,
+"who": "N",
+"tag": "fast",
+"say": "At the river Granicus, you charge first, in a white-plumed helmet everyone can see.",
+"t0": 297.966,
+"t1": 302.414,
+"words": [
+{
+"w": "at",
+"t": 297.996
+},
+{
+"w": "the",
+"t": 298.157
+},
+{
+"w": "river",
+"t": 298.372
+},
+{
+"w": "granicus",
+"t": 298.694
+},
+{
+"w": "you",
+"t": 299.178
+},
+{
+"w": "charge",
+"t": 299.393
+},
+{
+"w": "first",
+"t": 299.769
+},
+{
+"w": "in",
+"t": 300.091
+},
+{
+"w": "a",
+"t": 300.252
+},
+{
+"w": "white-plumed",
+"t": 300.36
+},
+{
+"w": "helmet",
+"t": 301.005
+},
+{
+"w": "everyone",
+"t": 301.381
+},
+{
+"w": "can",
+"t": 301.865
+},
+{
+"w": "see",
+"t": 302.079
+}
+]
+},
+{
+"i": 60,
+"who": "N",
+"tag": "tense",
+"say": "A Persian noble raises his sword behind your head.",
+"t0": 302.714,
+"t1": 305.63,
+"words": [
+{
+"w": "a",
+"t": 302.744
+},
+{
+"w": "persian",
+"t": 302.855
+},
+{
+"w": "noble",
+"t": 303.298
+},
+{
+"w": "raises",
+"t": 303.629
+},
+{
+"w": "his",
+"t": 304.017
+},
+{
+"w": "sword",
+"t": 304.238
+},
+{
+"w": "behind",
+"t": 304.57
+},
+{
+"w": "your",
+"t": 304.957
+},
+{
+"w": "head",
+"t": 305.234
+}
+]
+},
+{
+"i": 61,
+"who": "CLEITUS",
+"tag": "shout",
+"say": "Alexander! Behind you!",
+"t0": 305.83,
+"t1": 307.264,
+"words": [
+{
+"w": "alexander",
+"t": 305.86
+},
+{
+"w": "behind",
+"t": 306.472
+},
+{
+"w": "you",
+"t": 306.9
+}
+]
+},
+{
+"i": 62,
+"who": "N",
+"tag": "shout",
+"say": "Your friend Cleitus cuts the man's arm off just in time.",
+"t0": 307.464,
+"t1": 310.52,
+"words": [
+{
+"w": "your",
+"t": 307.494
+},
+{
+"w": "friend",
+"t": 307.758
+},
+{
+"w": "cleitus",
+"t": 308.128
+},
+{
+"w": "cuts",
+"t": 308.551
+},
+{
+"w": "the",
+"t": 308.815
+},
+{
+"w": "man's",
+"t": 309.026
+},
+{
+"w": "arm",
+"t": 309.291
+},
+{
+"w": "off",
+"t": 309.502
+},
+{
+"w": "just",
+"t": 309.713
+},
+{
+"w": "in",
+"t": 309.977
+},
+{
+"w": "time",
+"t": 310.136
+}
+]
+},
+{
+"i": 63,
+"who": "N",
+"tag": "wry",
+"say": "Remember Cleitus. You owe him your life.",
+"t0": 310.82,
+"t1": 313.029,
+"words": [
+{
+"w": "remember",
+"t": 310.85
+},
+{
+"w": "cleitus",
+"t": 311.325
+},
+{
+"w": "you",
+"t": 311.748
+},
+{
+"w": "owe",
+"t": 311.959
+},
+{
+"w": "him",
+"t": 312.17
+},
+{
+"w": "your",
+"t": 312.381
+},
+{
+"w": "life",
+"t": 312.645
+}
+]
+},
+{
+"i": 64,
+"who": "N",
+"tag": "calm",
+"say": "At Gordium, there's a knot so complicated that legend says whoever unties it will rule all of Asia.",
+"t0": 315.529,
+"t1": 321.862,
+"words": [
+{
+"w": "at",
+"t": 315.559
+},
+{
+"w": "gordium",
+"t": 315.751
+},
+{
+"w": "there's",
+"t": 316.26
+},
+{
+"w": "a",
+"t": 316.707
+},
+{
+"w": "knot",
+"t": 316.834
+},
+{
+"w": "so",
+"t": 317.153
+},
+{
+"w": "complicated",
+"t": 317.344
+},
+{
+"w": "that",
+"t": 318.109
+},
+{
+"w": "legend",
+"t": 318.427
+},
+{
+"w": "says",
+"t": 318.874
+},
+{
+"w": "whoever",
+"t": 319.192
+},
+{
+"w": "unties",
+"t": 319.702
+},
+{
+"w": "it",
+"t": 320.148
+},
+{
+"w": "will",
+"t": 320.339
+},
+{
+"w": "rule",
+"t": 320.658
+},
+{
+"w": "all",
+"t": 320.977
+},
+{
+"w": "of",
+"t": 321.232
+},
+{
+"w": "asia",
+"t": 321.423
+}
+]
+},
+{
+"i": 65,
+"who": "N",
+"tag": "wry",
+"say": "You look at it for a while.",
+"t0": 322.162,
+"t1": 323.505,
+"words": [
+{
+"w": "you",
+"t": 322.192
+},
+{
+"w": "look",
+"t": 322.368
+},
+{
+"w": "at",
+"t": 322.59
+},
+{
+"w": "it",
+"t": 322.722
+},
+{
+"w": "for",
+"t": 322.855
+},
+{
+"w": "a",
+"t": 323.032
+},
+{
+"w": "while",
+"t": 323.12
+}
+]
+},
+{
+"i": 66,
+"who": "N",
+"tag": "fast",
+"say": "Then you draw your sword and cut it in half.",
+"t0": 323.805,
+"t1": 325.759,
+"words": [
+{
+"w": "then",
+"t": 323.835
+},
+{
+"w": "you",
+"t": 324.04
+},
+{
+"w": "draw",
+"t": 324.204
+},
+{
+"w": "your",
+"t": 324.409
+},
+{
+"w": "sword",
+"t": 324.614
+},
+{
+"w": "and",
+"t": 324.86
+},
+{
+"w": "cut",
+"t": 325.024
+},
+{
+"w": "it",
+"t": 325.188
+},
+{
+"w": "in",
+"t": 325.311
+},
+{
+"w": "half",
+"t": 325.434
+}
+]
+},
+{
+"i": 67,
+"who": "N",
+"tag": "tense",
+"say": "At Issus, you finally meet the Persian king, Darius the Third, and his army of tens of thousands.",
+"t0": 326.059,
+"t1": 332.009,
+"words": [
+{
+"w": "at",
+"t": 326.089
+},
+{
+"w": "issus",
+"t": 326.274
+},
+{
+"w": "you",
+"t": 326.644
+},
+{
+"w": "finally",
+"t": 326.891
+},
+{
+"w": "meet",
+"t": 327.385
+},
+{
+"w": "the",
+"t": 327.693
+},
+{
+"w": "persian",
+"t": 327.94
+},
+{
+"w": "king",
+"t": 328.434
+},
+{
+"w": "darius",
+"t": 328.742
+},
+{
+"w": "the",
+"t": 329.174
+},
+{
+"w": "third",
+"t": 329.421
+},
+{
+"w": "and",
+"t": 329.791
+},
+{
+"w": "his",
+"t": 330.038
+},
+{
+"w": "army",
+"t": 330.285
+},
+{
+"w": "of",
+"t": 330.593
+},
+{
+"w": "tens",
+"t": 330.779
+},
+{
+"w": "of",
+"t": 331.087
+},
+{
+"w": "thousands",
+"t": 331.272
+}
+]
+},
+{
+"i": 68,
+"who": "DARIUS",
+"tag": "shout",
+"say": "Who is this boy? Bring me his head!",
+"t0": 332.209,
+"t1": 334.21,
+"words": [
+{
+"w": "who",
+"t": 332.239
+},
+{
+"w": "is",
+"t": 332.457
+},
+{
+"w": "this",
+"t": 332.62
+},
+{
+"w": "boy",
+"t": 332.892
+},
+{
+"w": "bring",
+"t": 333.11
+},
+{
+"w": "me",
+"t": 333.437
+},
+{
+"w": "his",
+"t": 333.6
+},
+{
+"w": "head",
+"t": 333.818
+}
+]
+},
+{
+"i": 69,
+"who": "N",
+"tag": "fast",
+"say": "You aim straight for his chariot. Darius turns and runs, leaving behind his tent, his treasure and his family.",
+"t0": 334.41,
+"t1": 340.661,
+"words": [
+{
+"w": "you",
+"t": 334.44
+},
+{
+"w": "aim",
+"t": 334.668
+},
+{
+"w": "straight",
+"t": 334.896
+},
+{
+"w": "for",
+"t": 335.409
+},
+{
+"w": "his",
+"t": 335.637
+},
+{
+"w": "chariot",
+"t": 335.865
+},
+{
+"w": "darius",
+"t": 336.322
+},
+{
+"w": "turns",
+"t": 336.721
+},
+{
+"w": "and",
+"t": 337.063
+},
+{
+"w": "runs",
+"t": 337.291
+},
+{
+"w": "leaving",
+"t": 337.576
+},
+{
+"w": "behind",
+"t": 338.032
+},
+{
+"w": "his",
+"t": 338.431
+},
+{
+"w": "tent",
+"t": 338.66
+},
+{
+"w": "his",
+"t": 338.945
+},
+{
+"w": "treasure",
+"t": 339.173
+},
+{
+"w": "and",
+"t": 339.686
+},
+{
+"w": "his",
+"t": 339.914
+},
+{
+"w": "family",
+"t": 340.142
+}
+]
+},
+{
+"i": 70,
+"who": "N",
+"tag": "warm",
+"say": "You treat his mother, his wife and his daughters like royalty. His mother will one day love you like a son.",
+"t0": 340.961,
+"t1": 347.119,
+"words": [
+{
+"w": "you",
+"t": 340.991
+},
+{
+"w": "treat",
+"t": 341.22
+},
+{
+"w": "his",
+"t": 341.564
+},
+{
+"w": "mother",
+"t": 341.792
+},
+{
+"w": "his",
+"t": 342.193
+},
+{
+"w": "wife",
+"t": 342.422
+},
+{
+"w": "and",
+"t": 342.708
+},
+{
+"w": "his",
+"t": 342.937
+},
+{
+"w": "daughters",
+"t": 343.166
+},
+{
+"w": "like",
+"t": 343.738
+},
+{
+"w": "royalty",
+"t": 344.024
+},
+{
+"w": "his",
+"t": 344.482
+},
+{
+"w": "mother",
+"t": 344.711
+},
+{
+"w": "will",
+"t": 345.111
+},
+{
+"w": "one",
+"t": 345.397
+},
+{
+"w": "day",
+"t": 345.626
+},
+{
+"w": "love",
+"t": 345.855
+},
+{
+"w": "you",
+"t": 346.141
+},
+{
+"w": "like",
+"t": 346.37
+},
+{
+"w": "a",
+"t": 346.656
+},
+{
+"w": "son",
+"t": 346.77
+}
+]
+},
+{
+"i": 71,
+"who": "N",
+"tag": "awe",
+"say": "Persia is another world. Royal roads with a fresh horse waiting at every station. Palaces covered in gold. Kings who never eat with commoners.",
+"t0": 347.419,
+"t1": 357.609,
+"words": [
+{
+"w": "persia",
+"t": 347.449
+},
+{
+"w": "is",
+"t": 347.955
+},
+{
+"w": "another",
+"t": 348.171
+},
+{
+"w": "world",
+"t": 348.749
+},
+{
+"w": "royal",
+"t": 349.183
+},
+{
+"w": "roads",
+"t": 349.616
+},
+{
+"w": "with",
+"t": 350.049
+},
+{
+"w": "a",
+"t": 350.411
+},
+{
+"w": "fresh",
+"t": 350.555
+},
+{
+"w": "horse",
+"t": 350.988
+},
+{
+"w": "waiting",
+"t": 351.422
+},
+{
+"w": "at",
+"t": 351.999
+},
+{
+"w": "every",
+"t": 352.216
+},
+{
+"w": "station",
+"t": 352.65
+},
+{
+"w": "palaces",
+"t": 353.227
+},
+{
+"w": "covered",
+"t": 353.805
+},
+{
+"w": "in",
+"t": 354.383
+},
+{
+"w": "gold",
+"t": 354.6
+},
+{
+"w": "kings",
+"t": 354.961
+},
+{
+"w": "who",
+"t": 355.394
+},
+{
+"w": "never",
+"t": 355.683
+},
+{
+"w": "eat",
+"t": 356.116
+},
+{
+"w": "with",
+"t": 356.405
+},
+{
+"w": "commoners",
+"t": 356.766
+}
+]
+},
+{
+"i": 72,
+"who": "N",
+"tag": "calm",
+"say": "Then Egypt opens its gates without a fight. They crown you pharaoh. In the desert, a priest of the god Ammon greets you as \"son of god\".",
+"t0": 357.909,
+"t1": 366.537,
+"words": [
+{
+"w": "then",
+"t": 357.939
+},
+{
+"w": "egypt",
+"t": 358.262
+},
+{
+"w": "opens",
+"t": 358.651
+},
+{
+"w": "its",
+"t": 359.039
+},
+{
+"w": "gates",
+"t": 359.298
+},
+{
+"w": "without",
+"t": 359.686
+},
+{
+"w": "a",
+"t": 360.204
+},
+{
+"w": "fight",
+"t": 360.333
+},
+{
+"w": "they",
+"t": 360.722
+},
+{
+"w": "crown",
+"t": 361.045
+},
+{
+"w": "you",
+"t": 361.433
+},
+{
+"w": "pharaoh",
+"t": 361.692
+},
+{
+"w": "in",
+"t": 362.21
+},
+{
+"w": "the",
+"t": 362.404
+},
+{
+"w": "desert",
+"t": 362.663
+},
+{
+"w": "a",
+"t": 363.116
+},
+{
+"w": "priest",
+"t": 363.246
+},
+{
+"w": "of",
+"t": 363.699
+},
+{
+"w": "the",
+"t": 363.893
+},
+{
+"w": "god",
+"t": 364.152
+},
+{
+"w": "ammon",
+"t": 364.411
+},
+{
+"w": "greets",
+"t": 364.799
+},
+{
+"w": "you",
+"t": 365.252
+},
+{
+"w": "as",
+"t": 365.511
+},
+{
+"w": "son",
+"t": 365.705
+},
+{
+"w": "of",
+"t": 365.964
+},
+{
+"w": "god",
+"t": 366.158
+}
+]
+},
+{
+"i": 73,
+"who": "OLYMPIAS",
+"tag": "whisper",
+"say": "I told you.",
+"t0": 366.737,
+"t1": 367.911,
+"words": [
+{
+"w": "i",
+"t": 366.767
+},
+{
+"w": "told",
+"t": 366.953
+},
+{
+"w": "you",
+"t": 367.419
+}
+]
+},
+{
+"i": 74,
+"who": "N",
+"tag": "fast",
+"say": "At Gaugamela, Darius brings his whole empire against you, with chariots that have blades on their wheels.",
+"t0": 368.111,
+"t1": 374.14,
+"words": [
+{
+"w": "at",
+"t": 368.141
+},
+{
+"w": "gaugamela",
+"t": 368.312
+},
+{
+"w": "darius",
+"t": 368.883
+},
+{
+"w": "brings",
+"t": 369.283
+},
+{
+"w": "his",
+"t": 369.682
+},
+{
+"w": "whole",
+"t": 369.911
+},
+{
+"w": "empire",
+"t": 370.253
+},
+{
+"w": "against",
+"t": 370.653
+},
+{
+"w": "you",
+"t": 371.109
+},
+{
+"w": "with",
+"t": 371.338
+},
+{
+"w": "chariots",
+"t": 371.623
+},
+{
+"w": "that",
+"t": 372.137
+},
+{
+"w": "have",
+"t": 372.422
+},
+{
+"w": "blades",
+"t": 372.707
+},
+{
+"w": "on",
+"t": 373.107
+},
+{
+"w": "their",
+"t": 373.278
+},
+{
+"w": "wheels",
+"t": 373.621
+}
+]
+},
+{
+"i": 75,
+"who": "N",
+"tag": "tense",
+"say": "Your men simply step aside and let the chariots pass through.",
+"t0": 374.44,
+"t1": 377.725,
+"words": [
+{
+"w": "your",
+"t": 374.47
+},
+{
+"w": "men",
+"t": 374.727
+},
+{
+"w": "simply",
+"t": 374.933
+},
+{
+"w": "step",
+"t": 375.292
+},
+{
+"w": "aside",
+"t": 375.549
+},
+{
+"w": "and",
+"t": 375.858
+},
+{
+"w": "let",
+"t": 376.063
+},
+{
+"w": "the",
+"t": 376.269
+},
+{
+"w": "chariots",
+"t": 376.474
+},
+{
+"w": "pass",
+"t": 376.937
+},
+{
+"w": "through",
+"t": 377.194
+}
+]
+},
+{
+"i": 76,
+"who": "N",
+"tag": "shout",
+"say": "You charge for Darius again. And again, he runs.",
+"t0": 378.025,
+"t1": 381.01,
+"words": [
+{
+"w": "you",
+"t": 378.055
+},
+{
+"w": "charge",
+"t": 378.301
+},
+{
+"w": "for",
+"t": 378.733
+},
+{
+"w": "darius",
+"t": 378.979
+},
+{
+"w": "again",
+"t": 379.411
+},
+{
+"w": "and",
+"t": 379.781
+},
+{
+"w": "again",
+"t": 380.027
+},
+{
+"w": "he",
+"t": 380.397
+},
+{
+"w": "runs",
+"t": 380.582
+}
+]
+},
+{
+"i": 77,
+"who": "N",
+"tag": "sad",
+"say": "Months later, his own men stab him and leave him dying in a cart. You cover his body with your own cloak.",
+"t0": 381.31,
+"t1": 388.161,
+"words": [
+{
+"w": "months",
+"t": 381.34
+},
+{
+"w": "later",
+"t": 381.796
+},
+{
+"w": "his",
+"t": 382.186
+},
+{
+"w": "own",
+"t": 382.446
+},
+{
+"w": "men",
+"t": 382.707
+},
+{
+"w": "stab",
+"t": 382.967
+},
+{
+"w": "him",
+"t": 383.292
+},
+{
+"w": "and",
+"t": 383.552
+},
+{
+"w": "leave",
+"t": 383.813
+},
+{
+"w": "him",
+"t": 384.203
+},
+{
+"w": "dying",
+"t": 384.463
+},
+{
+"w": "in",
+"t": 384.854
+},
+{
+"w": "a",
+"t": 385.049
+},
+{
+"w": "cart",
+"t": 385.179
+},
+{
+"w": "you",
+"t": 385.504
+},
+{
+"w": "cover",
+"t": 385.764
+},
+{
+"w": "his",
+"t": 386.155
+},
+{
+"w": "body",
+"t": 386.415
+},
+{
+"w": "with",
+"t": 386.74
+},
+{
+"w": "your",
+"t": 387.066
+},
+{
+"w": "own",
+"t": 387.391
+},
+{
+"w": "cloak",
+"t": 387.651
+}
+]
+},
+{
+"i": 78,
+"who": "N",
+"tag": "awe",
+"say": "At twenty-five, you're King of Asia.",
+"t0": 388.461,
+"t1": 390.401,
+"words": [
+{
+"w": "at",
+"t": 388.491
+},
+{
+"w": "twenty-five",
+"t": 388.654
+},
+{
+"w": "you're",
+"t": 389.251
+},
+{
+"w": "king",
+"t": 389.576
+},
+{
+"w": "of",
+"t": 389.847
+},
+{
+"w": "asia",
+"t": 390.01
+}
+]
+},
+{
+"i": 79,
+"who": "N",
+"tag": "calm",
+"say": "You keep going. Into Afghanistan. Into the mountains. You marry a Bactrian noblewoman called Roxana.",
+"t0": 392.901,
+"t1": 399.515,
+"words": [
+{
+"w": "you",
+"t": 392.931
+},
+{
+"w": "keep",
+"t": 393.198
+},
+{
+"w": "going",
+"t": 393.531
+},
+{
+"w": "into",
+"t": 393.931
+},
+{
+"w": "afghanistan",
+"t": 394.264
+},
+{
+"w": "into",
+"t": 395.064
+},
+{
+"w": "the",
+"t": 395.397
+},
+{
+"w": "mountains",
+"t": 395.663
+},
+{
+"w": "you",
+"t": 396.33
+},
+{
+"w": "marry",
+"t": 396.596
+},
+{
+"w": "a",
+"t": 396.996
+},
+{
+"w": "bactrian",
+"t": 397.129
+},
+{
+"w": "noblewoman",
+"t": 397.729
+},
+{
+"w": "called",
+"t": 398.462
+},
+{
+"w": "roxana",
+"t": 398.929
+}
+]
+},
+{
+"i": 80,
+"who": "N",
+"tag": "tense",
+"say": "And slowly, you change. You start dressing like a Persian king. You ask men to bow to you.",
+"t0": 399.815,
+"t1": 405.191,
+"words": [
+{
+"w": "and",
+"t": 399.845
+},
+{
+"w": "slowly",
+"t": 400.086
+},
+{
+"w": "you",
+"t": 400.506
+},
+{
+"w": "change",
+"t": 400.746
+},
+{
+"w": "you",
+"t": 401.167
+},
+{
+"w": "start",
+"t": 401.407
+},
+{
+"w": "dressing",
+"t": 401.767
+},
+{
+"w": "like",
+"t": 402.308
+},
+{
+"w": "a",
+"t": 402.608
+},
+{
+"w": "persian",
+"t": 402.728
+},
+{
+"w": "king",
+"t": 403.209
+},
+{
+"w": "you",
+"t": 403.509
+},
+{
+"w": "ask",
+"t": 403.749
+},
+{
+"w": "men",
+"t": 403.99
+},
+{
+"w": "to",
+"t": 404.23
+},
+{
+"w": "bow",
+"t": 404.41
+},
+{
+"w": "to",
+"t": 404.65
+},
+{
+"w": "you",
+"t": 404.831
+}
+]
+},
+{
+"i": 81,
+"who": "N",
+"tag": "tense",
+"say": "One night, at a feast, an old soldier has had too much wine.",
+"t0": 405.491,
+"t1": 409.093,
+"words": [
+{
+"w": "one",
+"t": 405.521
+},
+{
+"w": "night",
+"t": 405.759
+},
+{
+"w": "at",
+"t": 406.116
+},
+{
+"w": "a",
+"t": 406.295
+},
+{
+"w": "feast",
+"t": 406.414
+},
+{
+"w": "an",
+"t": 406.771
+},
+{
+"w": "old",
+"t": 406.949
+},
+{
+"w": "soldier",
+"t": 407.187
+},
+{
+"w": "has",
+"t": 407.664
+},
+{
+"w": "had",
+"t": 407.902
+},
+{
+"w": "too",
+"t": 408.14
+},
+{
+"w": "much",
+"t": 408.378
+},
+{
+"w": "wine",
+"t": 408.676
+}
+]
+},
+{
+"i": 82,
+"who": "CLEITUS",
+"tag": "shout",
+"say": "Your father did the real work! And I saved your life at the Granicus, with this hand!",
+"t0": 409.293,
+"t1": 413.358,
+"words": [
+{
+"w": "your",
+"t": 409.323
+},
+{
+"w": "father",
+"t": 409.559
+},
+{
+"w": "did",
+"t": 409.889
+},
+{
+"w": "the",
+"t": 410.078
+},
+{
+"w": "real",
+"t": 410.267
+},
+{
+"w": "work",
+"t": 410.502
+},
+{
+"w": "and",
+"t": 410.738
+},
+{
+"w": "i",
+"t": 410.927
+},
+{
+"w": "saved",
+"t": 411.021
+},
+{
+"w": "your",
+"t": 411.304
+},
+{
+"w": "life",
+"t": 411.54
+},
+{
+"w": "at",
+"t": 411.776
+},
+{
+"w": "the",
+"t": 411.917
+},
+{
+"w": "granicus",
+"t": 412.106
+},
+{
+"w": "with",
+"t": 412.53
+},
+{
+"w": "this",
+"t": 412.766
+},
+{
+"w": "hand",
+"t": 413.002
+}
+]
+},
+{
+"i": 83,
+"who": "N",
+"tag": "shout",
+"say": "You grab a spear.",
+"t0": 413.558,
+"t1": 414.608,
+"words": [
+{
+"w": "you",
+"t": 413.588
+},
+{
+"w": "grab",
+"t": 413.8
+},
+{
+"w": "a",
+"t": 414.064
+},
+{
+"w": "spear",
+"t": 414.17
+}
+]
+},
+{
+"i": 84,
+"who": "N",
+"tag": "whisper",
+"say": "Cleitus is dead before he hits the floor.",
+"t0": 414.908,
+"t1": 417.255,
+"words": [
+{
+"w": "cleitus",
+"t": 414.938
+},
+{
+"w": "is",
+"t": 415.366
+},
+{
+"w": "dead",
+"t": 415.527
+},
+{
+"w": "before",
+"t": 415.795
+},
+{
+"w": "he",
+"t": 416.17
+},
+{
+"w": "hits",
+"t": 416.331
+},
+{
+"w": "the",
+"t": 416.599
+},
+{
+"w": "floor",
+"t": 416.813
+}
+]
+},
+{
+"i": 85,
+"who": "N",
+"tag": "sad",
+"say": "You lock yourself in your tent for three days and refuse to eat.",
+"t0": 418.155,
+"t1": 422.151,
+"words": [
+{
+"w": "you",
+"t": 418.185
+},
+{
+"w": "lock",
+"t": 418.425
+},
+{
+"w": "yourself",
+"t": 418.726
+},
+{
+"w": "in",
+"t": 419.267
+},
+{
+"w": "your",
+"t": 419.447
+},
+{
+"w": "tent",
+"t": 419.747
+},
+{
+"w": "for",
+"t": 420.048
+},
+{
+"w": "three",
+"t": 420.288
+},
+{
+"w": "days",
+"t": 420.649
+},
+{
+"w": "and",
+"t": 420.949
+},
+{
+"w": "refuse",
+"t": 421.19
+},
+{
+"w": "to",
+"t": 421.61
+},
+{
+"w": "eat",
+"t": 421.791
+}
+]
+},
+{
+"i": 86,
+"who": "N",
+"tag": "tense",
+"say": "India is nothing like home. Monsoon rain for weeks on end, armour rotting on your back, and snakes in the tents at night.",
+"t0": 422.451,
+"t1": 429.887,
+"words": [
+{
+"w": "india",
+"t": 422.481
+},
+{
+"w": "is",
+"t": 422.852
+},
+{
+"w": "nothing",
+"t": 423.037
+},
+{
+"w": "like",
+"t": 423.531
+},
+{
+"w": "home",
+"t": 423.839
+},
+{
+"w": "monsoon",
+"t": 424.148
+},
+{
+"w": "rain",
+"t": 424.642
+},
+{
+"w": "for",
+"t": 424.951
+},
+{
+"w": "weeks",
+"t": 425.198
+},
+{
+"w": "on",
+"t": 425.568
+},
+{
+"w": "end",
+"t": 425.753
+},
+{
+"w": "armour",
+"t": 426.0
+},
+{
+"w": "rotting",
+"t": 426.433
+},
+{
+"w": "on",
+"t": 426.926
+},
+{
+"w": "your",
+"t": 427.112
+},
+{
+"w": "back",
+"t": 427.42
+},
+{
+"w": "and",
+"t": 427.729
+},
+{
+"w": "snakes",
+"t": 427.976
+},
+{
+"w": "in",
+"t": 428.408
+},
+{
+"w": "the",
+"t": 428.593
+},
+{
+"w": "tents",
+"t": 428.84
+},
+{
+"w": "at",
+"t": 429.211
+},
+{
+"w": "night",
+"t": 429.396
+}
+]
+},
+{
+"i": 87,
+"who": "N",
+"tag": "calm",
+"say": "In India, a king named Porus waits across a flooded river with war elephants.",
+"t0": 430.187,
+"t1": 435.067,
+"words": [
+{
+"w": "in",
+"t": 430.217
+},
+{
+"w": "india",
+"t": 430.403
+},
+{
+"w": "a",
+"t": 430.777
+},
+{
+"w": "king",
+"t": 430.901
+},
+{
+"w": "named",
+"t": 431.212
+},
+{
+"w": "porus",
+"t": 431.586
+},
+{
+"w": "waits",
+"t": 431.959
+},
+{
+"w": "across",
+"t": 432.333
+},
+{
+"w": "a",
+"t": 432.769
+},
+{
+"w": "flooded",
+"t": 432.893
+},
+{
+"w": "river",
+"t": 433.391
+},
+{
+"w": "with",
+"t": 433.764
+},
+{
+"w": "war",
+"t": 434.076
+},
+{
+"w": "elephants",
+"t": 434.325
+}
+]
+},
+{
+"i": 88,
+"who": "N",
+"tag": "fast",
+"say": "You cross at night in a thunderstorm and beat him anyway.",
+"t0": 435.367,
+"t1": 438.377,
+"words": [
+{
+"w": "you",
+"t": 435.397
+},
+{
+"w": "cross",
+"t": 435.598
+},
+{
+"w": "at",
+"t": 435.899
+},
+{
+"w": "night",
+"t": 436.049
+},
+{
+"w": "in",
+"t": 436.35
+},
+{
+"w": "a",
+"t": 436.501
+},
+{
+"w": "thunderstorm",
+"t": 436.601
+},
+{
+"w": "and",
+"t": 437.253
+},
+{
+"w": "beat",
+"t": 437.454
+},
+{
+"w": "him",
+"t": 437.705
+},
+{
+"w": "anyway",
+"t": 437.906
+}
+]
+},
+{
+"i": 89,
+"who": "ALEXANDER",
+"tag": "calm",
+"say": "How do you wish to be treated?",
+"t0": 438.577,
+"t1": 439.963,
+"words": [
+{
+"w": "how",
+"t": 438.607
+},
+{
+"w": "do",
+"t": 438.772
+},
+{
+"w": "you",
+"t": 438.895
+},
+{
+"w": "wish",
+"t": 439.06
+},
+{
+"w": "to",
+"t": 439.266
+},
+{
+"w": "be",
+"t": 439.39
+},
+{
+"w": "treated",
+"t": 439.514
+}
+]
+},
+{
+"i": 90,
+"who": "PORUS",
+"tag": "calm",
+"say": "Like a king.",
+"t0": 440.163,
+"t1": 441.46,
+"words": [
+{
+"w": "like",
+"t": 440.193
+},
+{
+"w": "a",
+"t": 440.671
+},
+{
+"w": "king",
+"t": 440.863
+}
+]
+},
+{
+"i": 91,
+"who": "N",
+"tag": "warm",
+"say": "You let him keep his kingdom.",
+"t0": 441.66,
+"t1": 443.12,
+"words": [
+{
+"w": "you",
+"t": 441.69
+},
+{
+"w": "let",
+"t": 441.871
+},
+{
+"w": "him",
+"t": 442.052
+},
+{
+"w": "keep",
+"t": 442.232
+},
+{
+"w": "his",
+"t": 442.458
+},
+{
+"w": "kingdom",
+"t": 442.639
+}
+]
+},
+{
+"i": 92,
+"who": "N",
+"tag": "sad",
+"say": "But soon after, your old horse Bucephalus dies. He's nearly thirty. You build a city where he fell and name it after him.",
+"t0": 443.42,
+"t1": 451.739,
+"words": [
+{
+"w": "but",
+"t": 443.45
+},
+{
+"w": "soon",
+"t": 443.729
+},
+{
+"w": "after",
+"t": 444.078
+},
+{
+"w": "your",
+"t": 444.497
+},
+{
+"w": "old",
+"t": 444.846
+},
+{
+"w": "horse",
+"t": 445.126
+},
+{
+"w": "bucephalus",
+"t": 445.544
+},
+{
+"w": "dies",
+"t": 446.312
+},
+{
+"w": "he's",
+"t": 446.662
+},
+{
+"w": "nearly",
+"t": 446.941
+},
+{
+"w": "thirty",
+"t": 447.43
+},
+{
+"w": "you",
+"t": 447.918
+},
+{
+"w": "build",
+"t": 448.198
+},
+{
+"w": "a",
+"t": 448.616
+},
+{
+"w": "city",
+"t": 448.756
+},
+{
+"w": "where",
+"t": 449.105
+},
+{
+"w": "he",
+"t": 449.524
+},
+{
+"w": "fell",
+"t": 449.734
+},
+{
+"w": "and",
+"t": 450.083
+},
+{
+"w": "name",
+"t": 450.362
+},
+{
+"w": "it",
+"t": 450.711
+},
+{
+"w": "after",
+"t": 450.921
+},
+{
+"w": "him",
+"t": 451.339
+}
+]
+},
+{
+"i": 93,
+"who": "N",
+"tag": "tense",
+"say": "And then, at the river Hyphasis, it happens.",
+"t0": 454.239,
+"t1": 456.631,
+"words": [
+{
+"w": "and",
+"t": 454.269
+},
+{
+"w": "then",
+"t": 454.482
+},
+{
+"w": "at",
+"t": 454.749
+},
+{
+"w": "the",
+"t": 454.909
+},
+{
+"w": "river",
+"t": 455.123
+},
+{
+"w": "hyphasis",
+"t": 455.443
+},
+{
+"w": "it",
+"t": 455.924
+},
+{
+"w": "happens",
+"t": 456.084
+}
+]
+},
+{
+"i": 94,
+"who": "N",
+"tag": "calm",
+"say": "Your army has marched for eight years. Thousands of miles from home. Their boots are gone. Their armour is rusting.",
+"t0": 456.931,
+"t1": 463.933,
+"words": [
+{
+"w": "your",
+"t": 456.961
+},
+{
+"w": "army",
+"t": 457.267
+},
+{
+"w": "has",
+"t": 457.573
+},
+{
+"w": "marched",
+"t": 457.817
+},
+{
+"w": "for",
+"t": 458.307
+},
+{
+"w": "eight",
+"t": 458.552
+},
+{
+"w": "years",
+"t": 458.919
+},
+{
+"w": "thousands",
+"t": 459.286
+},
+{
+"w": "of",
+"t": 459.898
+},
+{
+"w": "miles",
+"t": 460.081
+},
+{
+"w": "from",
+"t": 460.448
+},
+{
+"w": "home",
+"t": 460.754
+},
+{
+"w": "their",
+"t": 461.06
+},
+{
+"w": "boots",
+"t": 461.427
+},
+{
+"w": "are",
+"t": 461.794
+},
+{
+"w": "gone",
+"t": 462.039
+},
+{
+"w": "their",
+"t": 462.345
+},
+{
+"w": "armour",
+"t": 462.712
+},
+{
+"w": "is",
+"t": 463.14
+},
+{
+"w": "rusting",
+"t": 463.324
+}
+]
+},
+{
+"i": 95,
+"who": "ALEXANDER",
+"tag": "shout",
+"say": "One more push, and the whole world is ours!",
+"t0": 464.133,
+"t1": 466.218,
+"words": [
+{
+"w": "one",
+"t": 464.163
+},
+{
+"w": "more",
+"t": 464.348
+},
+{
+"w": "push",
+"t": 464.578
+},
+{
+"w": "and",
+"t": 464.808
+},
+{
+"w": "the",
+"t": 464.992
+},
+{
+"w": "whole",
+"t": 465.177
+},
+{
+"w": "world",
+"t": 465.453
+},
+{
+"w": "is",
+"t": 465.729
+},
+{
+"w": "ours",
+"t": 465.867
+}
+]
+},
+{
+"i": 96,
+"who": "N",
+"tag": "whisper",
+"say": "Silence.",
+"t0": 466.418,
+"t1": 467.234,
+"words": [
+{
+"w": "silence",
+"t": 466.448
+}
+]
+},
+{
+"i": 97,
+"who": "N",
+"tag": "tense",
+"say": "Then your officer Coenus steps forward.",
+"t0": 468.634,
+"t1": 470.649,
+"words": [
+{
+"w": "then",
+"t": 468.664
+},
+{
+"w": "your",
+"t": 468.903
+},
+{
+"w": "officer",
+"t": 469.142
+},
+{
+"w": "coenus",
+"t": 469.525
+},
+{
+"w": "steps",
+"t": 469.86
+},
+{
+"w": "forward",
+"t": 470.147
+}
+]
+},
+{
+"i": 98,
+"who": "COENUS",
+"tag": "sad",
+"say": "We have followed you everywhere. But the men want to see their families before they die.",
+"t0": 470.849,
+"t1": 476.261,
+"words": [
+{
+"w": "we",
+"t": 470.879
+},
+{
+"w": "have",
+"t": 471.061
+},
+{
+"w": "followed",
+"t": 471.363
+},
+{
+"w": "you",
+"t": 471.907
+},
+{
+"w": "everywhere",
+"t": 472.149
+},
+{
+"w": "but",
+"t": 472.815
+},
+{
+"w": "the",
+"t": 473.057
+},
+{
+"w": "men",
+"t": 473.298
+},
+{
+"w": "want",
+"t": 473.54
+},
+{
+"w": "to",
+"t": 473.843
+},
+{
+"w": "see",
+"t": 474.024
+},
+{
+"w": "their",
+"t": 474.266
+},
+{
+"w": "families",
+"t": 474.629
+},
+{
+"w": "before",
+"t": 475.173
+},
+{
+"w": "they",
+"t": 475.597
+},
+{
+"w": "die",
+"t": 475.899
+}
+]
+},
+{
+"i": 99,
+"who": "N",
+"tag": "sad",
+"say": "You sulk in your tent for three days. Nobody changes their mind.",
+"t0": 476.461,
+"t1": 480.852,
+"words": [
+{
+"w": "you",
+"t": 476.491
+},
+{
+"w": "sulk",
+"t": 476.76
+},
+{
+"w": "in",
+"t": 477.097
+},
+{
+"w": "your",
+"t": 477.299
+},
+{
+"w": "tent",
+"t": 477.635
+},
+{
+"w": "for",
+"t": 477.972
+},
+{
+"w": "three",
+"t": 478.241
+},
+{
+"w": "days",
+"t": 478.645
+},
+{
+"w": "nobody",
+"t": 478.982
+},
+{
+"w": "changes",
+"t": 479.453
+},
+{
+"w": "their",
+"t": 479.992
+},
+{
+"w": "mind",
+"t": 480.396
+}
+]
+},
+{
+"i": 100,
+"who": "N",
+"tag": "calm",
+"say": "So you turn back. The men who never lost a battle beat you with the one thing you couldn't fight: homesickness.",
+"t0": 481.152,
+"t1": 487.267,
+"words": [
+{
+"w": "so",
+"t": 481.182
+},
+{
+"w": "you",
+"t": 481.348
+},
+{
+"w": "turn",
+"t": 481.569
+},
+{
+"w": "back",
+"t": 481.845
+},
+{
+"w": "the",
+"t": 482.121
+},
+{
+"w": "men",
+"t": 482.342
+},
+{
+"w": "who",
+"t": 482.563
+},
+{
+"w": "never",
+"t": 482.784
+},
+{
+"w": "lost",
+"t": 483.115
+},
+{
+"w": "a",
+"t": 483.392
+},
+{
+"w": "battle",
+"t": 483.502
+},
+{
+"w": "beat",
+"t": 483.889
+},
+{
+"w": "you",
+"t": 484.165
+},
+{
+"w": "with",
+"t": 484.386
+},
+{
+"w": "the",
+"t": 484.662
+},
+{
+"w": "one",
+"t": 484.883
+},
+{
+"w": "thing",
+"t": 485.104
+},
+{
+"w": "you",
+"t": 485.435
+},
+{
+"w": "couldn't",
+"t": 485.656
+},
+{
+"w": "fight",
+"t": 486.098
+},
+{
+"w": "homesickness",
+"t": 486.429
+}
+]
+},
+{
+"i": 101,
+"who": "N",
+"tag": "tense",
+"say": "On the way home, you cross the Gedrosian desert. Thousands die of heat and thirst.",
+"t0": 487.567,
+"t1": 492.461,
+"words": [
+{
+"w": "on",
+"t": 487.597
+},
+{
+"w": "the",
+"t": 487.775
+},
+{
+"w": "way",
+"t": 488.012
+},
+{
+"w": "home",
+"t": 488.249
+},
+{
+"w": "you",
+"t": 488.546
+},
+{
+"w": "cross",
+"t": 488.783
+},
+{
+"w": "the",
+"t": 489.139
+},
+{
+"w": "gedrosian",
+"t": 489.376
+},
+{
+"w": "desert",
+"t": 489.969
+},
+{
+"w": "thousands",
+"t": 490.384
+},
+{
+"w": "die",
+"t": 490.977
+},
+{
+"w": "of",
+"t": 491.214
+},
+{
+"w": "heat",
+"t": 491.392
+},
+{
+"w": "and",
+"t": 491.689
+},
+{
+"w": "thirst",
+"t": 491.926
+}
+]
+},
+{
+"i": 102,
+"who": "N",
+"tag": "calm",
+"say": "When your soldiers find a little water, they bring it to you in a helmet.",
+"t0": 492.761,
+"t1": 496.58,
+"words": [
+{
+"w": "when",
+"t": 492.791
+},
+{
+"w": "your",
+"t": 493.046
+},
+{
+"w": "soldiers",
+"t": 493.301
+},
+{
+"w": "find",
+"t": 493.759
+},
+{
+"w": "a",
+"t": 494.014
+},
+{
+"w": "little",
+"t": 494.116
+},
+{
+"w": "water",
+"t": 494.473
+},
+{
+"w": "they",
+"t": 494.778
+},
+{
+"w": "bring",
+"t": 495.033
+},
+{
+"w": "it",
+"t": 495.339
+},
+{
+"w": "to",
+"t": 495.492
+},
+{
+"w": "you",
+"t": 495.645
+},
+{
+"w": "in",
+"t": 495.848
+},
+{
+"w": "a",
+"t": 496.001
+},
+{
+"w": "helmet",
+"t": 496.103
+}
+]
+},
+{
+"i": 103,
+"who": "N",
+"tag": "awe",
+"say": "You pour it onto the sand. If they can't drink, neither will you.",
+"t0": 496.88,
+"t1": 500.467,
+"words": [
+{
+"w": "you",
+"t": 496.91
+},
+{
+"w": "pour",
+"t": 497.131
+},
+{
+"w": "it",
+"t": 497.409
+},
+{
+"w": "onto",
+"t": 497.575
+},
+{
+"w": "the",
+"t": 497.852
+},
+{
+"w": "sand",
+"t": 498.074
+},
+{
+"w": "if",
+"t": 498.351
+},
+{
+"w": "they",
+"t": 498.517
+},
+{
+"w": "can't",
+"t": 498.794
+},
+{
+"w": "drink",
+"t": 499.072
+},
+{
+"w": "neither",
+"t": 499.404
+},
+{
+"w": "will",
+"t": 499.848
+},
+{
+"w": "you",
+"t": 500.125
+}
+]
+},
+{
+"i": 104,
+"who": "N",
+"tag": "calm",
+"say": "You make it back to Babylon. You're thirty-two, and you're already planning your next war.",
+"t0": 503.367,
+"t1": 508.072,
+"words": [
+{
+"w": "you",
+"t": 503.397
+},
+{
+"w": "make",
+"t": 503.611
+},
+{
+"w": "it",
+"t": 503.879
+},
+{
+"w": "back",
+"t": 504.04
+},
+{
+"w": "to",
+"t": 504.308
+},
+{
+"w": "babylon",
+"t": 504.469
+},
+{
+"w": "you're",
+"t": 504.897
+},
+{
+"w": "thirty-two",
+"t": 505.219
+},
+{
+"w": "and",
+"t": 505.755
+},
+{
+"w": "you're",
+"t": 505.969
+},
+{
+"w": "already",
+"t": 506.291
+},
+{
+"w": "planning",
+"t": 506.72
+},
+{
+"w": "your",
+"t": 507.202
+},
+{
+"w": "next",
+"t": 507.47
+},
+{
+"w": "war",
+"t": 507.738
+}
+]
+},
+{
+"i": 105,
+"who": "N",
+"tag": "sad",
+"say": "But Hephaestion, your oldest friend, has died of a fever. You're never quite the same.",
+"t0": 508.372,
+"t1": 513.565,
+"words": [
+{
+"w": "but",
+"t": 508.402
+},
+{
+"w": "hephaestion",
+"t": 508.648
+},
+{
+"w": "your",
+"t": 509.386
+},
+{
+"w": "oldest",
+"t": 509.694
+},
+{
+"w": "friend",
+"t": 510.124
+},
+{
+"w": "has",
+"t": 510.555
+},
+{
+"w": "died",
+"t": 510.801
+},
+{
+"w": "of",
+"t": 511.108
+},
+{
+"w": "a",
+"t": 511.293
+},
+{
+"w": "fever",
+"t": 511.416
+},
+{
+"w": "you're",
+"t": 511.785
+},
+{
+"w": "never",
+"t": 512.153
+},
+{
+"w": "quite",
+"t": 512.522
+},
+{
+"w": "the",
+"t": 512.891
+},
+{
+"w": "same",
+"t": 513.137
+}
+]
+},
+{
+"i": 106,
+"who": "N",
+"tag": "tense",
+"say": "In June of 323 BC, after a long night of feasting, you get a fever too.",
+"t0": 513.865,
+"t1": 519.752,
+"words": [
+{
+"w": "in",
+"t": 513.895
+},
+{
+"w": "june",
+"t": 514.144
+},
+{
+"w": "of",
+"t": 514.56
+},
+{
+"w": "323",
+"t": 514.809
+},
+{
+"w": "bc",
+"t": 515.142
+},
+{
+"w": "after",
+"t": 515.391
+},
+{
+"w": "a",
+"t": 515.89
+},
+{
+"w": "long",
+"t": 516.057
+},
+{
+"w": "night",
+"t": 516.472
+},
+{
+"w": "of",
+"t": 516.971
+},
+{
+"w": "feasting",
+"t": 517.221
+},
+{
+"w": "you",
+"t": 517.969
+},
+{
+"w": "get",
+"t": 518.301
+},
+{
+"w": "a",
+"t": 518.634
+},
+{
+"w": "fever",
+"t": 518.8
+},
+{
+"w": "too",
+"t": 519.299
+}
+]
+},
+{
+"i": 107,
+"who": "N",
+"tag": "sad",
+"say": "It gets worse. You can't speak. Your soldiers file past your bed, one by one, to say goodbye.",
+"t0": 520.052,
+"t1": 526.196,
+"words": [
+{
+"w": "it",
+"t": 520.082
+},
+{
+"w": "gets",
+"t": 520.286
+},
+{
+"w": "worse",
+"t": 520.627
+},
+{
+"w": "you",
+"t": 521.035
+},
+{
+"w": "can't",
+"t": 521.308
+},
+{
+"w": "speak",
+"t": 521.648
+},
+{
+"w": "your",
+"t": 522.057
+},
+{
+"w": "soldiers",
+"t": 522.398
+},
+{
+"w": "file",
+"t": 523.011
+},
+{
+"w": "past",
+"t": 523.351
+},
+{
+"w": "your",
+"t": 523.692
+},
+{
+"w": "bed",
+"t": 524.032
+},
+{
+"w": "one",
+"t": 524.305
+},
+{
+"w": "by",
+"t": 524.577
+},
+{
+"w": "one",
+"t": 524.781
+},
+{
+"w": "to",
+"t": 525.054
+},
+{
+"w": "say",
+"t": 525.258
+},
+{
+"w": "goodbye",
+"t": 525.531
+}
+]
+},
+{
+"i": 108,
+"who": "OFFICER",
+"tag": "whisper",
+"say": "To whom do you leave the empire?",
+"t0": 526.396,
+"t1": 528.382,
+"words": [
+{
+"w": "to",
+"t": 526.426
+},
+{
+"w": "whom",
+"t": 526.598
+},
+{
+"w": "do",
+"t": 526.885
+},
+{
+"w": "you",
+"t": 527.057
+},
+{
+"w": "leave",
+"t": 527.286
+},
+{
+"w": "the",
+"t": 527.631
+},
+{
+"w": "empire",
+"t": 527.86
+}
+]
+},
+{
+"i": 109,
+"who": "ALEXANDER",
+"tag": "whisper",
+"say": "To the strongest.",
+"t0": 528.582,
+"t1": 529.606,
+"words": [
+{
+"w": "to",
+"t": 528.612
+},
+{
+"w": "the",
+"t": 528.766
+},
+{
+"w": "strongest",
+"t": 528.972
+}
+]
+},
+{
+"i": 110,
+"who": "N",
+"tag": "sad",
+"say": "You die at thirty-two. Within a year, your generals are at war over your empire.",
+"t0": 530.706,
+"t1": 536.14,
+"words": [
+{
+"w": "you",
+"t": 530.736
+},
+{
+"w": "die",
+"t": 531.01
+},
+{
+"w": "at",
+"t": 531.285
+},
+{
+"w": "thirty-two",
+"t": 531.491
+},
+{
+"w": "within",
+"t": 532.177
+},
+{
+"w": "a",
+"t": 532.657
+},
+{
+"w": "year",
+"t": 532.794
+},
+{
+"w": "your",
+"t": 533.138
+},
+{
+"w": "generals",
+"t": 533.481
+},
+{
+"w": "are",
+"t": 534.098
+},
+{
+"w": "at",
+"t": 534.373
+},
+{
+"w": "war",
+"t": 534.579
+},
+{
+"w": "over",
+"t": 534.853
+},
+{
+"w": "your",
+"t": 535.196
+},
+{
+"w": "empire",
+"t": 535.539
+}
+]
+},
+{
+"i": 111,
+"who": "N",
+"tag": "awe",
+"say": "You conquered more than five million square kilometres, from Greece to India. You founded cities that still carry your name, and you never lost a battle.",
+"t0": 537.04,
+"t1": 546.513,
+"words": [
+{
+"w": "you",
+"t": 537.07
+},
+{
+"w": "conquered",
+"t": 537.318
+},
+{
+"w": "more",
+"t": 537.94
+},
+{
+"w": "than",
+"t": 538.251
+},
+{
+"w": "five",
+"t": 538.561
+},
+{
+"w": "million",
+"t": 538.872
+},
+{
+"w": "square",
+"t": 539.369
+},
+{
+"w": "kilometres",
+"t": 539.804
+},
+{
+"w": "from",
+"t": 540.488
+},
+{
+"w": "greece",
+"t": 540.799
+},
+{
+"w": "to",
+"t": 541.234
+},
+{
+"w": "india",
+"t": 541.42
+},
+{
+"w": "you",
+"t": 541.793
+},
+{
+"w": "founded",
+"t": 542.042
+},
+{
+"w": "cities",
+"t": 542.539
+},
+{
+"w": "that",
+"t": 542.974
+},
+{
+"w": "still",
+"t": 543.285
+},
+{
+"w": "carry",
+"t": 543.658
+},
+{
+"w": "your",
+"t": 544.031
+},
+{
+"w": "name",
+"t": 544.342
+},
+{
+"w": "and",
+"t": 544.652
+},
+{
+"w": "you",
+"t": 544.901
+},
+{
+"w": "never",
+"t": 545.15
+},
+{
+"w": "lost",
+"t": 545.523
+},
+{
+"w": "a",
+"t": 545.833
+},
+{
+"w": "battle",
+"t": 545.958
+}
+]
+},
+{
+"i": 112,
+"who": "N",
+"tag": "warm",
+"say": "And on a riverbank in what's now Pakistan, there was once a city named after a black horse who was scared of his own shadow.",
+"t0": 546.813,
+"t1": 554.218,
+"words": [
+{
+"w": "and",
+"t": 546.843
+},
+{
+"w": "on",
+"t": 547.081
+},
+{
+"w": "a",
+"t": 547.259
+},
+{
+"w": "riverbank",
+"t": 547.378
+},
+{
+"w": "in",
+"t": 547.973
+},
+{
+"w": "what's",
+"t": 548.151
+},
+{
+"w": "now",
+"t": 548.508
+},
+{
+"w": "pakistan",
+"t": 548.746
+},
+{
+"w": "there",
+"t": 549.281
+},
+{
+"w": "was",
+"t": 549.638
+},
+{
+"w": "once",
+"t": 549.876
+},
+{
+"w": "a",
+"t": 550.173
+},
+{
+"w": "city",
+"t": 550.292
+},
+{
+"w": "named",
+"t": 550.589
+},
+{
+"w": "after",
+"t": 550.946
+},
+{
+"w": "a",
+"t": 551.303
+},
+{
+"w": "black",
+"t": 551.422
+},
+{
+"w": "horse",
+"t": 551.779
+},
+{
+"w": "who",
+"t": 552.135
+},
+{
+"w": "was",
+"t": 552.373
+},
+{
+"w": "scared",
+"t": 552.611
+},
+{
+"w": "of",
+"t": 553.027
+},
+{
+"w": "his",
+"t": 553.206
+},
+{
+"w": "own",
+"t": 553.444
+},
+{
+"w": "shadow",
+"t": 553.682
+}
+]
+},
+{
+"i": 113,
+"who": "N",
+"tag": "calm",
+"say": "So, knowing all of it, the glory, the friends you'd lose, and the men who finally said no,",
+"t0": 554.518,
+"t1": 559.714,
+"words": [
+{
+"w": "so",
+"t": 554.548
+},
+{
+"w": "knowing",
+"t": 554.726
+},
+{
+"w": "all",
+"t": 555.201
+},
+{
+"w": "of",
+"t": 555.438
+},
+{
+"w": "it",
+"t": 555.616
+},
+{
+"w": "the",
+"t": 555.795
+},
+{
+"w": "glory",
+"t": 556.032
+},
+{
+"w": "the",
+"t": 556.388
+},
+{
+"w": "friends",
+"t": 556.626
+},
+{
+"w": "you'd",
+"t": 557.101
+},
+{
+"w": "lose",
+"t": 557.398
+},
+{
+"w": "and",
+"t": 557.694
+},
+{
+"w": "the",
+"t": 557.932
+},
+{
+"w": "men",
+"t": 558.169
+},
+{
+"w": "who",
+"t": 558.407
+},
+{
+"w": "finally",
+"t": 558.644
+},
+{
+"w": "said",
+"t": 559.119
+},
+{
+"w": "no",
+"t": 559.416
+}
+]
+},
+{
+"i": 114,
+"who": "N",
+"tag": "awe",
+"say": "would you still choose to be born as Alexander the Great?",
+"t0": 560.014,
+"t1": 563.127,
+"words": [
+{
+"w": "would",
+"t": 560.044
+},
+{
+"w": "you",
+"t": 560.356
+},
+{
+"w": "still",
+"t": 560.564
+},
+{
+"w": "choose",
+"t": 560.876
+},
+{
+"w": "to",
+"t": 561.24
+},
+{
+"w": "be",
+"t": 561.396
+},
+{
+"w": "born",
+"t": 561.552
+},
+{
+"w": "as",
+"t": 561.811
+},
+{
+"w": "alexander",
+"t": 561.967
+},
+{
+"w": "the",
+"t": 562.487
+},
+{
+"w": "great",
+"t": 562.695
+}
+]
+}
+]
+}
