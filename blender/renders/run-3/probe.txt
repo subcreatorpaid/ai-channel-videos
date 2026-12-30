@@ -1,0 +1,11 @@
+OK   polyhaven hdri: {'hdri': '/home/runner/assets/kloofendal_48d_partly_cloudy_puresky_2k.exr'}
+OK   polyhaven dirt: {'Diffuse': '/home/runner/assets/aerial_rocks_02_diff_2k.jpg', 'nor_gl': '/home/runner/assets/aerial_rocks_02_nor_gl_2k.jpg', 'Rough': '/home/runner/assets/aerial_rocks_02_rough_2k.jpg', 'Displacement': '/home/runner/assets/aerial_rocks_02_disp_2k.jpg', 'AO': '/home/runner/assets/aerial_rocks_02_ao_2k.jpg'}
+OK   polyhaven stone: {'Diffuse': '/home/runner/assets/castle_wall_slates_diff_2k.jpg', 'nor_gl': '/home/runner/assets/castle_wall_slates_nor_gl_2k.jpg', 'Rough': '/home/runner/assets/castle_wall_slates_rough_2k.jpg', 'Displacement': '/home/runner/assets/castle_wall_slates_disp_2k.jpg', 'AO': '/home/runner/assets/castle_wall_slates_ao_2k.jpg'}
+OK   polyhaven plaster: {'Diffuse': '/home/runner/assets/beige_wall_001_diff_2k.jpg', 'nor_gl': '/home/runner/assets/beige_wall_001_nor_gl_2k.jpg', 'Rough': '/home/runner/assets/beige_wall_001_rough_2k.jpg', 'Displacement': '/home/runner/assets/beige_wall_001_disp_2k.jpg', 'AO': '/home/runner/assets/beige_wall_001_ao_2k.jpg'}
+OK   makehuman system assets: 280737770
+OK   mpfb github releases: []
+OK   blender extensions mpfb: ('2.0.18', 45956992)
+OK   rhubarb releases: ['https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip', 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-macOS.zip', 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Windows.zip']
+FAIL cmu mocap bvh (cgspeed mirror): HTTP Error 404: Not Found
+FAIL poly pizza horse search: HTTP Error 403: Forbidden
+FAIL smithsonian 3d: HTTP Error 404: Not Found

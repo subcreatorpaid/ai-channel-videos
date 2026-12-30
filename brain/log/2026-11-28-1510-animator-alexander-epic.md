@@ -1,0 +1,1 @@
+2026-11-28 15:10 | animator | Alexander the Great 10-min epic 3D video: new cel-shaded 3D format (animator/src/epic, style "epic"), 115-line script with 10 voices, per-scene music + SFX mix, 178 shots, reference sheets; 1080p render running | owner: watch and give notes
